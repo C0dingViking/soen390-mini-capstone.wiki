@@ -80,12 +80,12 @@ _Italicized entries_ are used as placeholders for wiki pages that do not exist y
    5. [Sprint 5](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Refactoring-Report#sprint-5)
    6. [Sprint 6](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Refactoring-Report#sprint-6)
 10. [Quality Measurements](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements)
-   1. [Sprint 1](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-1)
-   2. [Sprint 2](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-2)
-   3. [Sprint 3](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-3)
-   4. [Sprint 4](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-4)
-   5. [Sprint 5](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-5)
-   6. [Sprint 6](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-6)
+    1. [Sprint 1](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-1)
+    2. [Sprint 2](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-2)
+    3. [Sprint 3](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-3)
+    4. [Sprint 4](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-4)
+    5. [Sprint 5](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-5)
+    6. [Sprint 6](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Quality-Measurements#sprint-6)
 
 
 
