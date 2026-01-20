@@ -26,3 +26,24 @@
 - Questions to be asked:
   - How will the TA/product owner be assigned?
   - When can we meet with our TA?
+
+# January 19th, 2026
+
+**Meeting Type:** Sprint 2 Planning
+
+**Attendees:** All team members
+
+- Determined [EPIC-1](https://github.com/C0dingViking/soen390-mini-capstone/issues/13) and all its user stories should be completed during Sprint 2
+
+- Played planning poker to determine the Story Points for each user story in [EPIC-1](https://github.com/C0dingViking/soen390-mini-capstone/issues/13)
+
+- Next meetings:
+  - Friday, Jan 23rd @ 7pm $\Rightarrow$ review the mockups created for the Sprint 2 user stories
+  - Monday, Jan 26th @ 6pm $\Rightarrow$ first meeting with TA, followed by Sprint retrospective
+
+- Questions to be asked:
+  - How many of the Concordia buildings need to be supported by our app?
+  - Are the provided floor plans enough or do we need to make are own?
+    - **Answer:** the floor plans provided are sufficient but some of them might be more detailed than others. Indoor maps need to be consistent, hence some provided plans might need to be upgraded.
+  - Do we need an acceptance test per user story or per EPIC?
+    - **Answer:** acceptance tests should cover all user stories but one per epic is enough. We should therefore aim for one per user story.
