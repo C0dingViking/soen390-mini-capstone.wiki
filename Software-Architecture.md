@@ -21,6 +21,8 @@
 
 
 # References
+- Flutter Architecture
+  - [Guide to app architecture](https://docs.flutter.dev/app-architecture/guide)
 - Domain Model
   - [Domain Modeling by Example | codeburst](https://codeburst.io/rule-your-domain-model-d4beae6806c)
   - [Domain Modeling: What you need to know before coding | Thoughtworks Canada](https://www.thoughtworks.com/en-ca/insights/blog/agile-project-management/domain-modeling-what-you-need-to-know-before-coding)
