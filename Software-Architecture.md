@@ -37,7 +37,7 @@ There is no prebuilt UI widget for sign-in screens. The plugin requires an AWS a
 
 #### Pros
 
-The plugin provides a prebuilt widget for the sign in screen. Authentication can be done via email and password. Existing Google, Apple, Facebook, Twitter, GitHub account login is also possible. It supports scope selection for account data access if using an existing account. Cloud storage of users is done via `cloud_firestore`. It is available on both Android and IOS. An implementation without the widget is available at [firebase_auth](https://pub.dev/packages/firebase_auth).
+The plugin provides a prebuilt widget for the sign in screen. Authentication can be done via email and password. Existing Google, Apple, Facebook, Twitter, GitHub account login is also possible. It supports scope selection for account data access if using an existing account. Cloud storage of users is done via `cloud_firestore`. It is available on both Android and iOS. An implementation without the widget is available at [firebase_auth](https://pub.dev/packages/firebase_auth).
 
 #### Cons
 
@@ -59,7 +59,7 @@ Does not support other platforms than Google. There is no build-in database. Doe
 |--------|------|------|
 | **[amplify_auth_cognito](https://pub.dev/packages/amplify_auth_cognito)** | Email/password authentication<br>Phone authentication<br>Social logins (Google, Facebook, Apple)<br>AWS service integration<br>Android & iOS support | No prebuilt UI widget<br>Requires AWS account setup<br>Cognito user pool configuration needed<br>Free plan limitations |
 | **[firebase_ui_auth](https://pub.dev/packages/firebase_ui_auth)** | Prebuilt sign-in widget<br>Email/password authentication<br>Multiple social logins (Google, Apple, Facebook, Twitter, GitHub)<br>Scope selection support<br>Cloud storage via cloud_firestore<br>Android & iOS support | No phone authentication in free plan<br>Free plan has user limitations |
-| **[google_sign_in](https://pub.dev/packages/google_sign_in)** | Google account authentication<br>Scope selection support | Google platform only<br>No built-in database<br>No prebuilt widget |
+| **[google_sign_in](https://pub.dev/packages/google_sign_in)** | Google account authentication<br>Scope selection support<br>Android & iOS support | Google platform only<br>No built-in database<br>No prebuilt widget |
 
 
 ## Database
@@ -98,7 +98,7 @@ It supports both IOS and Android mobile platforms. It reports the location servi
 
 #### Cons
 
-Platform specific configuration is requried (`Android Manifest` on Android and `Info.plist` on IOS). 
+Platform specific configuration is requried (`Android Manifest` on Android and `Info.plist` on iOS). 
 
 ### [location](https://pub.dev/packages/location)
 
