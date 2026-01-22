@@ -108,7 +108,7 @@ It supports both Android and iOS. It can retrieve the current location and provi
 
 #### Cons
 
-It offers less fine-grained control over accuracy and settings compared to `geolocator`. Platform-specific configuration is still required. Less popular than `geolocator`.
+It offers less fine-grained control over accuracy and settings compared to `geolocator`. Platform-specific configuration is still required. It is less popular than `geolocator`.
 
 ## Location Plugins Summary
 
