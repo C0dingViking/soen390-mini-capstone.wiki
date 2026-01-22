@@ -41,29 +41,29 @@ Its functionality is limited to map visualization and does not handle permission
 
 #### Pros
 
-It supports both IOS and Android mobile platforms. It reports the location services status and permissions on the device. It can get the current location and continously fetch it if asked.
+It supports both IOS and Android mobile platforms. It reports the location services status and permissions on the device. It can get the current location and continuously fetch it if asked.
 
 #### Cons
 
-Platform specific configuration is requried (`Android Manifest` on Android and `Info.plist` on IOS). The plugin has not seen an update in the last 6 months.
+Platform specific configuration is requried (`Android Manifest` on Android and `Info.plist` on IOS). 
 
 ### [location](https://pub.dev/packages/location)
 
 #### Pros
 
-It supports both Android and iOS. It can retrieve the current location and provide continuous location updates. Permission handling is built in, which simplifies usage for basic location features.
+It supports both Android and iOS. It can retrieve the current location and provide continuous location updates. Permission handling is built in, which simplifies usage for basic location features. Callbacks on location change.
 
 #### Cons
 
-It offers less fine-grained control over accuracy and settings compared to `geolocator`. Advanced features such as geofencing or robust background tracking are limited. Platform-specific configuration is still required.
+It offers less fine-grained control over accuracy and settings compared to `geolocator`. Platform-specific configuration is still required. Less popular than `geolocator`.
 
 ## Location Plugins Summary
 
 | Plugin | Pros | Cons |
 |--------|------|------|
 | **[flutter_map_location_marker](https://pub.dev/packages/flutter_map_location_marker)** | Integrates with flutter_map<br>Auto-updates user position<br>Shows device heading<br>Android & iOS support | Map visualization only<br>No permission handling<br>Requires flutter_map |
-| **[geolocator](https://pub.dev/packages/geolocator)** | Reports location service status<br>Permission management<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed<br>No updates in 6 months |
-| **[location](https://pub.dev/packages/location)** | Built-in permission handling<br>Current & continuous location<br>Android & iOS support | Less fine-grained control<br>Limited advanced features<br>Platform-specific config needed |
+| **[geolocator](https://pub.dev/packages/geolocator)** | Reports location service status<br>Permission management<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed |
+| **[location](https://pub.dev/packages/location)** | Built-in permission handling<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed<br>Less poopular |
 
 ## Database
 
