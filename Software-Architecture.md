@@ -70,7 +70,7 @@ Persistent storage of data.
 
 #### Pros
 
-Data stored on the cloud which allows for sync across devices. Data organized in documents that are stored in collections. This allows for efficient data query. Support for offline caching of changes and automatic upload to the clouse repository when connection is recovered.
+Data stored on the cloud which allows for sync across devices. Data organized in documents that are stored in collections. This allows for efficient data query. Support for offline caching of changes and automatic upload to the cloud repository when connection is recovered.
 
 #### Cons
 
@@ -80,13 +80,17 @@ The free quota has [limitations](https://cloud.google.com/firestore/pricing) on 
 
 #### Pros
 
-SQLite provides efficient write, read and updates to the stored data. Asynchronous operations allow for non blocking data manipulations. Officially recommended by Flutter for persistent storage. Android and iOS are fully supported.
+SQLite provides efficient write, read and updates to the stored data. Asynchronous operations allow for non blocking data manipulations. Officially recommended by Flutter for persistent storage. Provides helpers that wrap around the SQL calls. Android and iOS are fully supported.
 
 #### Cons
 
 SQLite knowledge is required to configure the schema of the database. The data is stored in a .db file on the machine which doesn't allow for seamless transition between devices.
 
-### [moor](https://pub.dev/documentation/moor/latest/)
+### [drift](https://pub.dev/packages/drift)
+
+#### Pros
+
+#### Cons
 
 ## Location
 
