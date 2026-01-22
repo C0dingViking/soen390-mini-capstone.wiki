@@ -19,6 +19,8 @@
 
 # External Libraries
 
+Below is an analysis of Flutter plugins that may be used in the project.
+
 ## Account
 
 ### [amplify_auth_cognito](https://pub.dev/packages/amplify_auth_cognito)
