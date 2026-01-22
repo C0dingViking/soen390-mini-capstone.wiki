@@ -118,9 +118,27 @@ It offers less fine-grained control over accuracy and settings compared to `geol
 | **[geolocator](https://pub.dev/packages/geolocator)** | Reports location service status<br>Permission management<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed |
 | **[location](https://pub.dev/packages/location)** | Built-in permission handling<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed<br>Less popular |
 
+## UI/UX
+
+### [fluentui_system_icons](https://pub.dev/packages/fluentui_system_icons)
+
+### [convex_bottom_bar](https://pub.dev/packages/convex_bottom_bar)
+
+### [bottom_navy_bar](https://pub.dev/packages/bottom_navy_bar)
+
+### [flex_color_scheme](https://pub.dev/packages/flex_color_scheme)
+
 ## Map
 
 ## Test
+
+## Development
+
+### [lints](https://pub.dev/packages/lints)
+
+### [dart_style](https://pub.dev/packages/dart_style)
+
+### [flutter_dotenv](https://pub.dev/packages/flutter_dotenv)
 
 # References
 - Flutter Architecture
