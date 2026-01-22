@@ -19,6 +19,55 @@
 
 # External Libraries
 
+## Map
+
+## Location
+
+Plugins that expose information related to the location of the device.
+
+### [flutter_map_location_marker](https://pub.dev/packages/flutter_map_location_marker)
+
+The plugin provides a widget to display the user’s current location on a [flutter_map](https://pub.dev/packages/flutter_map).
+
+#### Pros
+
+It integrates with `flutter_map` and automatically displays and updates the user’s position on the map. It supports Android and iOS. It shows the device's heading out of the box with the help of [flutter_compass](https://pub.dev/packages/flutter_compass).
+
+#### Cons
+
+Its functionality is limited to map visualization and does not handle permissions. It will only work alongside the `flutter_map` package.
+
+### [geolocator](https://pub.dev/packages/geolocator)
+
+#### Pros
+
+It supports both IOS and Android mobile platforms. It reports the location services status and permissions on the device. It can get the current location and continously fetch it if asked.
+
+#### Cons
+
+Platform specific configuration is requried (`Android Manifest` on Android and `Info.plist` on IOS). The plugin has not seen an update in the last 6 months.
+
+### [location](https://pub.dev/packages/location)
+
+#### Pros
+
+It supports both Android and iOS. It can retrieve the current location and provide continuous location updates. Permission handling is built in, which simplifies usage for basic location features.
+
+#### Cons
+
+It offers less fine-grained control over accuracy and settings compared to `geolocator`. Advanced features such as geofencing or robust background tracking are limited. Platform-specific configuration is still required.
+
+## Location Plugins Summary
+
+| Plugin | Pros | Cons |
+|--------|------|------|
+| **[flutter_map_location_marker](https://pub.dev/packages/flutter_map_location_marker)** | Integrates with flutter_map<br>Auto-updates user position<br>Shows device heading<br>Android & iOS support | Map visualization only<br>No permission handling<br>Requires flutter_map |
+| **[geolocator](https://pub.dev/packages/geolocator)** | Reports location service status<br>Permission management<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed<br>No updates in 6 months |
+| **[location](https://pub.dev/packages/location)** | Built-in permission handling<br>Current & continuous location<br>Android & iOS support | Less fine-grained control<br>Limited advanced features<br>Platform-specific config needed |
+
+## Database
+
+## Test
 
 # References
 - Flutter Architecture
