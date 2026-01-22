@@ -130,7 +130,15 @@ It offers less fine-grained control over accuracy and settings compared to `geol
 
 ## Map
 
+### [apple_maps_flutter](https://pub.dev/packages/apple_maps_flutter)
+
+### [flutter_map](https://pub.dev/packages/flutter_map)
+
+### [google_maps_flutter](https://pub.dev/packages/google_maps_flutter)
+
 ## Test
+
+### [flutter_test](https://api.flutter.dev/flutter/flutter_test/)
 
 ## Development
 
