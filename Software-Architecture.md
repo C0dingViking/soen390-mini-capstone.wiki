@@ -59,7 +59,18 @@ Does not support other platforms than Google. There is no build-in database. Doe
 | **[firebase_ui_auth](https://pub.dev/packages/firebase_ui_auth)** | Prebuilt sign-in widget<br>Email/password authentication<br>Multiple social logins (Google, Apple, Facebook, Twitter, GitHub)<br>Scope selection support<br>Cloud storage via cloud_firestore<br>Android & iOS support | No phone authentication in free plan<br>Free plan has user limitations |
 | **[google_sign_in](https://pub.dev/packages/google_sign_in)** | Google account authentication<br>Scope selection support | Google platform only<br>No built-in database<br>No prebuilt widget |
 
-## Map
+
+## Database
+
+### [cloud_firestore](https://pub.dev/packages/cloud_firestore)
+
+#### Pros
+
+Data stored on the cloud which allows for sync across devices. Data organized in documents that are stored in collections. This allows for efficient data query. Support for offline caching of changes and automatic upload to the clouse repository when connection is recovered.
+
+#### Cons
+
+The free quota has [limitations](https://cloud.google.com/firestore/pricing) on the daily database usage. No access to the MongoDB integration without an Enterprise edition.
 
 ## Location
 
@@ -105,7 +116,7 @@ It offers less fine-grained control over accuracy and settings compared to `geol
 | **[geolocator](https://pub.dev/packages/geolocator)** | Reports location service status<br>Permission management<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed |
 | **[location](https://pub.dev/packages/location)** | Built-in permission handling<br>Current & continuous location<br>Android & iOS support | Platform-specific config needed<br>Less popular |
 
-## Database
+## Map
 
 ## Test
 
