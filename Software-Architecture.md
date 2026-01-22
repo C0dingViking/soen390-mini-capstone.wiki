@@ -64,6 +64,8 @@ Does not support other platforms than Google. There is no build-in database. Doe
 
 ## Database
 
+Persistent storage of data.
+
 ### [cloud_firestore](https://pub.dev/packages/cloud_firestore)
 
 #### Pros
@@ -73,6 +75,16 @@ Data stored on the cloud which allows for sync across devices. Data organized in
 #### Cons
 
 The free quota has [limitations](https://cloud.google.com/firestore/pricing) on the daily database usage. No access to the MongoDB integration without an Enterprise edition.
+
+### [sqflite](https://pub.dev/packages/sqflite)
+
+#### Pros
+
+SQLite provides efficient write, read and updates to the stored data. Asynchronous operations allow for non blocking data manipulations. Officially recommended by Flutter for persistent storage. Android and iOS are fully supported.
+
+#### Cons
+
+SQLite knowledge is required to configure the schema of the database. The data is stored in a .db file on the machine which doesn't allow for seamless transition between devices.
 
 ## Location
 
