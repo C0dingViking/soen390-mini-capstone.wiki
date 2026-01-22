@@ -86,6 +86,8 @@ SQLite provides efficient write, read and updates to the stored data. Asynchrono
 
 SQLite knowledge is required to configure the schema of the database. The data is stored in a .db file on the machine which doesn't allow for seamless transition between devices.
 
+### [moor](https://pub.dev/documentation/moor/latest/)
+
 ## Location
 
 Plugins that expose information related to the location of the device.
