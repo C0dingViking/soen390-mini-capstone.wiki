@@ -288,6 +288,8 @@ It is limited to Flutter applications and cannot be used for pure Dart projects.
 
 ### [integration_test](https://github.com/flutter/flutter/tree/main/packages/integration_test)
 
+> The package is shipped with Flutter, hence this is strictly speaking not an *External Library*, but it provides important functionality that is worth mentioning.
+
 The plugin provides support for writing end-to-end integration tests for Flutter applications.
 
 #### Pros
