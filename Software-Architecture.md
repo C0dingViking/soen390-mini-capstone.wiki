@@ -86,11 +86,15 @@ SQLite provides efficient write, read and updates to the stored data. Asynchrono
 
 SQLite knowledge is required to configure the schema of the database. The data is stored in a .db file on the machine which doesn't allow for seamless transition between devices.
 
-### [drift](https://pub.dev/packages/drift)
+### [[mongo_dart](https://pub.dev/packages/mongo_dart)
 
 #### Pros
 
+A dart integration of MongoDB, an efficient and scalable database. Database can be hosted to allow access from different devices.
+
 #### Cons
+
+Requires an external hosting for the database to be accessible from different devices. The plugin is not widely used and may lack advanced features or have bugs that will not be addressed. Oriented towards servers and lacks security features that create potential risks if used in a mobile app.
 
 ## Location
 
