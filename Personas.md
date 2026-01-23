@@ -1,3 +1,18 @@
+# Persona List
+1. [P01 - New Student](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p01---new-student)
+2. [P02 - Year 2 - 4 Student](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p02---year-2-4-student)
+3. [P03 - Professor](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p03---professor)
+4. [P04 - Visitor](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p04---visitor)
+5. [P05 - Public Transit/Shuttle User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p05---public-transitshuttle-user)
+6. [P06 - Bike Commuter](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p06---bike-commuter)
+7. [P07 - Older User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p07---older-person)
+8. [P08 - Physically Impaired User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p08---physically-impaired-user)
+9. [P09 - Colourblind User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p09---colourblind-user)
+ 
+
+
+---
+
 # Persona P01 - New Student
 ### Demographic
 Name: Sam Carter
