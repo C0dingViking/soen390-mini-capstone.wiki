@@ -1,5 +1,16 @@
 # Personas
+The following personas were used in the design process:
+1. P01 - New Student
+2. P02 - Year 2 - 4 Student
+3. P03 - Professor
+4. P04 - Visitor
+5. P05 - Public Transit/Shuttle User
+6. P06 - Bike Commuter
+7. P07 - Older User
+8. P08 - Physically Impaired User
+9. P09 - Colourblind User
 
+See the [Personas wiki page](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas) for more details.
 
 # Equity
 
