@@ -86,7 +86,7 @@ SQLite provides efficient write, read and updates to the stored data. Asynchrono
 
 SQLite knowledge is required to configure the schema of the database. The data is stored in a .db file on the machine which doesn't allow for seamless transition between devices.
 
-### [[mongo_dart](https://pub.dev/packages/mongo_dart)
+### [mongo_dart](https://pub.dev/packages/mongo_dart)
 
 #### Pros
 
@@ -95,6 +95,15 @@ A dart integration of MongoDB, an efficient and scalable database. Database can 
 #### Cons
 
 Requires an external hosting for the database to be accessible from different devices. The plugin is not widely used and may lack advanced features or have bugs that will not be addressed. Oriented towards servers and lacks security features that create potential risks if used in a mobile app.
+
+## Database Plugins Summary
+
+| Plugin | Pros | Cons |
+|--------|------|------|
+| **[cloud_firestore](https://pub.dev/packages/cloud_firestore)** | Cloud storage with sync across devices<br>Document/collection data model<br>Efficient querying<br>Offline caching + auto sync | Free quota limitations<br>No MongoDB integration without Enterprise |
+| **[sqflite](https://pub.dev/packages/sqflite)** | Fast local read/write/update<br>Async operations<br>Official Flutter recommendation<br>SQL helpers<br>Android & iOS support | Requires SQL knowledge<br>Local `.db` storage only<br>No cross-device sync |
+| **[mongo_dart](https://pub.dev/packages/mongo_dart)** | MongoDB integration in Dart<br>Scalable database system<br>Can be cloud-hosted | Requires external hosting<br>Low adoption<br>Limited features/support<br>Security risks for mobile apps |
+
 
 ## Location
 
