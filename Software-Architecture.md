@@ -213,9 +213,52 @@ It requires more configuration than Flutter’s default theming system. It intro
 
 ### [apple_maps_flutter](https://pub.dev/packages/apple_maps_flutter)
 
-### [flutter_map](https://pub.dev/packages/flutter_map)
+#### Pros
+
+Provides a widget that embeds Apple maps into the mobile app. 
+
+#### Cons
+
+Works exclusively on iOS. The project hasn't seen much activity since 2023 and has many bugs according to the [github](https://github.com/fluttercommunity/apple_maps_flutter/issues) page.
 
 ### [google_maps_flutter](https://pub.dev/packages/google_maps_flutter)
+
+#### Pros
+
+Provides a widget thet embeds Google maps into the mobile app. The plugin is well documented and widely used. Supports vetor map features. Allows for high customization of layers and markers. Available on Android and iOS.
+
+#### Cons
+
+Relies on a Google Maps API key. Some heatmap features are unavailable.
+
+### [google_navigation_flutter](https://pub.dev/packages/google_navigation_flutter)
+
+#### Pros 
+
+Provides a navigation widget for a seemless integration with Google maps. Continue navigation when the app is sent to background (only Android). The plugin is developed by the Google team.
+
+#### Cons
+
+The project is in early stages of development (Beta). Some feature are only available on Android. Permissions request for location and background execution must be acquired by the developper. 
+
+### [flutter_map](https://pub.dev/packages/flutter_map)
+
+### Pros
+
+The project is open source. Supports various raster tile sources. Allows for thorough customization of layers and markers. Works on Android and iOS. Official map plugin recommended by Flutter.
+
+### Cons
+
+The plugin doesn't provide built in solutions for routing. Vector tile support is not available natively. 
+
+## Map Plugins Summary
+
+| Plugin | Pros | Cons |
+|--------|------|------|
+| **[apple_maps_flutter](https://pub.dev/packages/apple_maps_flutter)** | Embeds Apple Maps in Flutter app | iOS only<br>Inactive since 2023<br>Many reported bugs |
+| **[google_maps_flutter](https://pub.dev/packages/google_maps_flutter)** | Well documented & widely used<br>Vector map support<br>High customization (layers & markers)<br>Android & iOS support | Requires Google Maps API key<br>Some heatmap features unavailable |
+| **[google_navigation_flutter](https://pub.dev/packages/google_navigation_flutter)** | Navigation widget integration<br>Background navigation (Android)<br>Developed by Google | Beta stage<br>Some features Android-only<br>Manual permission handling required |
+| **[flutter_map](https://pub.dev/packages/flutter_map)** | Open source<br>Multiple raster tile sources<br>High customization<br>Android & iOS support<br>Official Flutter recommendation | No built-in routing<br>No native vector tile support |
 
 ## Test
 
@@ -237,5 +280,3 @@ It requires more configuration than Flutter’s default theming system. It intro
   - [Domain Modeling: What you need to know before coding | Thoughtworks Canada](https://www.thoughtworks.com/en-ca/insights/blog/agile-project-management/domain-modeling-what-you-need-to-know-before-coding)
 - Component Diagram
   - [Component Based Diagram - Unified Modeling Language (UML) - GeeksforGeeks](https://www.geeksforgeeks.org/software-engineering/component-based-diagram/)
-
-
