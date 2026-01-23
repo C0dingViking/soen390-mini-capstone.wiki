@@ -260,9 +260,52 @@ The plugin doesn't provide built in solutions for routing. Vector tile support i
 | **[google_navigation_flutter](https://pub.dev/packages/google_navigation_flutter)** | Navigation widget integration<br>Background navigation (Android)<br>Developed by Google | Beta stage<br>Some features Android-only<br>Manual permission handling required |
 | **[flutter_map](https://pub.dev/packages/flutter_map)** | Open source<br>Multiple raster tile sources<br>High customization<br>Android & iOS support<br>Official Flutter recommendation | No built-in routing<br>No native vector tile support |
 
-## Test
+## Testing
+
+### [test](https://pub.dev/packages/test)
+
+The plugin provides a core testing framework for writing and running unit tests in Dart applications.
+
+#### Pros
+
+It supports unit and basic integration testing with a simple and expressive API. It integrates well with Dart tooling and supports test grouping, setup, and assertions. It works across platforms and is widely adopted in the Dart ecosystem.
+
+#### Cons
+
+It does not provide Flutter-specific widgets or utilities. It is not suitable for testing UI components on its own. Additional packages are required for widget or integration testing.
 
 ### [flutter_test](https://api.flutter.dev/flutter/flutter_test/)
+
+The plugin provides testing utilities specifically designed for Flutter widget and UI testing.
+
+#### Pros
+
+It offers tools for widget testing, including rendering widgets in a test environment and simulating user interactions. It integrates tightly with the Flutter framework and supports golden tests and asynchronous UI testing. It supports Android, iOS, and web targets.
+
+#### Cons
+
+It is limited to Flutter applications and cannot be used for pure Dart projects. It is primarily focused on widget-level testing and does not cover full end-to-end scenarios. Tests can be slower compared to pure unit tests.
+
+### [integration_test](https://github.com/flutter/flutter/tree/main/packages/integration_test)
+
+The plugin provides support for writing end-to-end integration tests for Flutter applications.
+
+#### Pros
+
+It allows testing complete user flows across multiple screens. It runs on real devices and emulators and integrates with Flutter’s testing framework. It supports Android, iOS, and web platforms.
+
+#### Cons
+
+It requires additional setup compared to unit and widget tests. Tests are slower to execute and more complex to maintain. Debugging failures can be more difficult than in unit tests.
+
+## Test Plugins Summary
+
+| Plugin | Pros | Cons |
+|--------|------|------|
+| **[test](https://pub.dev/packages/test)** | Core Dart testing framework<br>Simple API<br>Wide ecosystem adoption<br>Cross-platform | No Flutter UI testing<br>Not suitable for widgets |
+| **[flutter_test](https://api.flutter.dev/flutter/flutter_test/)** | Widget testing tools<br>UI interaction simulation<br>Flutter integration<br>Multi-platform support | Flutter-only<br>Limited to widget tests<br>Slower than unit tests |
+| **[integration_test](https://github.com/flutter/flutter/tree/main/packages/integration_test)** | End-to-end testing<br>Real device support<br>Multi-platform | More setup required<br>Slower execution<br>Harder to debug |
+
 
 ## Development
 
