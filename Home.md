@@ -38,7 +38,7 @@ _Italicized entries_ are used as placeholders for wiki pages that do not exist y
    6. [Design Patterns](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Software-Architecture#design-patterns)
    7. [External Libraries](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Software-Architecture#external-libraries)
 5. [User Interface Design](https://github.com/C0dingViking/soen390-mini-capstone/wiki/User-Interface-Design)
-   1. [Personas](https://github.com/C0dingViking/soen390-mini-capstone/wiki/User-Interface-Design#personas)
+   1. [Personas](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas)
    2. [Equity](https://github.com/C0dingViking/soen390-mini-capstone/wiki/User-Interface-Design#equity)
    3. [Mockups](https://github.com/C0dingViking/soen390-mini-capstone/wiki/User-Interface-Design#mockups)
       1. [Sprint 2 Mockups](https://github.com/C0dingViking/soen390-mini-capstone/wiki/User-Interface-Design#sprint-2-mockups)
