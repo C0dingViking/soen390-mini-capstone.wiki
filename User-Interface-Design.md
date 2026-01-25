@@ -21,7 +21,7 @@ See the [Personas wiki page](https://github.com/C0dingViking/soen390-mini-capsto
 
 ## Sprint 2 Mockups
 
-### US-x.x
+[Link to Figma File](https://www.figma.com/design/fcjWFJ2turvSaqHOPMiQOe/SOEN390---Mockup?node-id=0-1&t=l2gbrRL28NBjDfaU-1)
 
 ## Sprint 3 Mockups
 
