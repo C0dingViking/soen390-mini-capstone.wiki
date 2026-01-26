@@ -17,11 +17,13 @@ See the [Personas wiki page](https://github.com/C0dingViking/soen390-mini-capsto
 
 # Mockups
 
+[Link to Figma File](https://www.figma.com/design/fcjWFJ2turvSaqHOPMiQOe/SOEN390---Mockup?node-id=0-1&t=l2gbrRL28NBjDfaU-1)
+
 > Mockups were not created for Sprint 1 since no user stories were scheduled to be completed during Sprint 1
 
 ## Sprint 2 Mockups
 
-[Link to Figma File](https://www.figma.com/design/fcjWFJ2turvSaqHOPMiQOe/SOEN390---Mockup?node-id=0-1&t=l2gbrRL28NBjDfaU-1)
+<img width="527" height="709" alt="image" src="https://github.com/user-attachments/assets/90c45b43-042a-4535-abbc-6c1104e55514" />
 
 ## Sprint 3 Mockups
 
