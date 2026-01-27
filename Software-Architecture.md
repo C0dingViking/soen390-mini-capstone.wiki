@@ -1,21 +1,80 @@
 # Overview
 
-The system uses the [Model-View-ViewModel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern (MVVM). This is a layered architecture pattern that commonly uses 2 layers: the UI layer and the data layer. However, the version of MVVM used for this project includes a third layer, the logic layer. Adding this optional layer promotes the [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) principle and it will help manage the size of the ViewModels since they are no longer responsible for the bulk of the application's business logic. 
+The system uses the [Model-View-ViewModel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern (MVVM). MVVM is an architectural pattern that separates concerns into Views, View Models, and Models. In Flutter applications, this is commonly simplified into a UI layer and a data layer. However, the version of MVVM used for this project includes a third layer, the logic layer. Adding this optional layer promotes the [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) principle and it will help manage the size of the View models since they are no longer responsible for the bulk of the application's business logic. 
 
-The MVVM architecture style was chosen since it is the style recommended by Flutter <sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>.
-
+<p align="center">
 <img width="80%" height="auto" alt="MVVM diagram with UI layer, Logic layer and Data layer" src="https://github.com/user-attachments/assets/6d5274ad-beb8-4523-a940-ff4041e9a64c" />
+</p>
+
+> The MVVM architecture style was chosen since it is the style recommended by Flutter <sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>.
 
 ## UI Layer
 
 The UI layer is responsible for interacting with the user. It is the layer that will display the application's data, such as the map, and it will receive user inputs, such as selecting a building. Based on the MVVM design pattern, the UI layer will have two architectural components:
-1. Views describe how to present the data to the user. In other words, Views will define the widgets needed for a feature. Lastly, Views are responsible for passing the user inputs to the ViewModels.
-2. ViewModels contain the logic to convert data into presentable data for the user. ViewModels request the required data from *[interactors](#logic-layer)* based on the inputs they receive from Views.
+
+### Views
+
+Views describe how to present the data to the user. In other words, Views will define the widgets needed for features. Views are responsible for passing the user inputs to the View models. Views should not contain any business logic and they should be passed all the data they need to display by the View models.
+According to the Flutter documentation<sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>, the only logic a View can have is:
+- Simple if-statements to show and hide widgets based on a flag or nullable field in the view model
+- Animation logic
+- Layout logic based on device information, like screen size or orientation.
+- Simple routing logic
+
+### View Models
+
+View models contain the logic to convert data into presentable data for the user. View models request the required data from [interactors](#interactors) based on the inputs they receive from Views. 
+A view model's main responsibilities include:
+- Requesting data from [interactors](#interactors) and formatting it such that it can be presented by the view
+- Maintaining the current state needed in the view, so that the view can be rebuilt without loosing data, for example, a field that remembers what building the user selected.
+- Exposes callbacks, called commands, to the view that can be attached to an event handler.
+
+> Every View should have a View model, hence they should have a one to one relationship.  
+> Commands are named for the [command pattern](https://en.wikipedia.org/wiki/Command_pattern), and are Dart functions that allow views to execute complex logic without knowledge of its implementation.
 
 ## Logic Layer
 
-The Logic layer is responsible for the business logic of the application.
+The Logic layer is responsible for abstracting the business logic. The Logic layer contains classes are often called interactors or use-cases.
 
+### Interactors
+
+Interactors are responsible for making interactions between the UI and Data layers simpler and more reusable. They take data from [repositories](#repositories) and make it suitable for the UI layer.  
+According to Flutter<sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>:
+```
+Use-cases are primarily used to encapsulate business logic that would otherwise live in the view model 
+and meets one or more of the following conditions:
+    1. Requires merging data from multiple repositories
+    2. Is exceedingly complex
+    3. The logic will be reused by different view models
+
+This layer is optional because not all applications or features within an application have these requirements.
+```
+
+However, to promote [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns), interactors were used even when none of the conditions were met. Further, forcing the use of interactors helped maintain a consistent architecture.
+
+## Data Layer
+
+The data layer of our application handles the business data. Two pieces of architecture make up the data layer: services and repositories. These pieces  have well-defined inputs and outputs which simplifies their reusability and testability.
+
+> Using MVVM language, services and repositories make up the application's model layer.
+
+### Repositories
+
+Repositories are the source of truth for our model data. They're responsible for polling data from services, and transforming that raw data into domain models. Domain models represent the data that the application needs, formatted in a way that our interactors can consume.
+
+Repositories handle the business logic associated with services, such as:
+- Caching
+- Error handling
+- Retry logic
+- Refreshing data
+- Polling services for new data
+- Refreshing data based on user actions
+
+### Services
+
+Services are in the lowest layer of our architecture. They wrap API endpoints and expose asynchronous response objects, such as `Future` and `Stream` objects. They're only used to isolate data-loading, and they hold no state.  
+Services are most helpful when the necessary data lives outside of our application's Dart code.  
+Services and repositories have a many-to-many relationship. A single Repository can use several services, and a service can be used by multiple repositories. 
 
 # Domain Model
 [Draw.io](https://drive.google.com/file/d/1YkPlAj5CXzXP-p-JNcXWF0avcu3FAOzM/view?usp=sharing)
