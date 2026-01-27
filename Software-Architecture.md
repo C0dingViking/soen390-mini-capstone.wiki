@@ -1,5 +1,21 @@
 # Overview
 
+The system uses the [Model-View-ViewModel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern (MVVM). This is a layered architecture pattern that commonly uses 2 layers: the UI layer and the data layer. However, the version of MVVM used for this project includes a third layer, the logic layer. Adding this optional layer promotes the [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) principle and it will help manage the size of the ViewModels since they are no longer responsible for the bulk of the application's business logic. 
+
+The MVVM architecture style was chosen since it is the style recommended by Flutter <sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>.
+
+<img width="80%" height="auto" alt="MVVM diagram with UI layer, Logic layer and Data layer" src="https://github.com/user-attachments/assets/6d5274ad-beb8-4523-a940-ff4041e9a64c" />
+
+## UI Layer
+
+The UI layer is responsible for interacting with the user. It is the layer that will display the application's data, such as the map, and it will receive user inputs, such as selecting a building. Based on the MVVM design pattern, the UI layer will have two architectural components:
+1. Views describe how to present the data to the user. In other words, Views will define the widgets needed for a feature. Lastly, Views are responsible for passing the user inputs to the ViewModels.
+2. ViewModels contain the logic to convert data into presentable data for the user. ViewModels request the required data from *[interactors](#logic-layer)* based on the inputs they receive from Views.
+
+## Logic Layer
+
+The Logic layer is responsible for the business logic of the application.
+
 
 # Domain Model
 [Draw.io](https://drive.google.com/file/d/1YkPlAj5CXzXP-p-JNcXWF0avcu3FAOzM/view?usp=sharing)
