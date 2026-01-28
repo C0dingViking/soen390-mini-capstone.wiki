@@ -6,7 +6,12 @@ The system uses the [Model-View-ViewModel](https://en.wikipedia.org/wiki/Model%E
 <img width="80%" height="auto" alt="MVVM diagram with UI layer, Logic layer and Data layer" src="https://github.com/user-attachments/assets/6d5274ad-beb8-4523-a940-ff4041e9a64c" />
 </p>
 
-> The MVVM architecture style was chosen since it is the style recommended by Flutter <sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>.
+The MVVM architectural style was chosen since it is the architecture recommended by Flutter <sup>[1](https://docs.flutter.dev/app-architecture/guide)</sup>. Aligning the project with Flutter’s recommended architecture ensures strong compatibility with the framework’s design principles and best practices.  
+
+Following a widely adopted architecture also provides access to a larger ecosystem of documentation, examples, and community support, which simplifies maintenance and reduces the risk of architectural inconsistencies as the application evolves.  
+
+Additionally, Flutter’s widget-based UI paradigm integrates naturally with a layered architecture such as MVVM. The clear separation between Views, View Models, and the underlying data and logic layers promotes separation of concerns, improves testability, and allows UI components to remain lightweight and focused solely on presentation.
+
 
 ## UI Layer
 
