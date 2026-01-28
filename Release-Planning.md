@@ -2,12 +2,49 @@
 
 ## Sprint Retrospective
 
+This sprint primarily focused on technical groundwork required to support future feature development, including architecture definition, project setup, and implementation of core infrastructure. As a result, no end-user-facing user stories were completed during this sprint.
+
+Several developer tasks were completed as part of this work. These tasks were necessary to enable the implementation of upcoming features and are tracked internally as user stories with IDs following the format US-0.x.
+
 |User Story ID|Planned USP|Status| Notes|
 |:------|:----:|:------:|:--------------|
-|US-x.x|x|e.g.|an example of how the table should be filled|
+|||||
+
+**Project Velocity after 1 sprint: 0**. No feature-related user stories were completed during this sprint. Consequently, the sprint velocity in terms of user story points is 0. The sprint was intentionally used to establish technical foundations required for future sprints.
+
+### Keep Doing
+- **Regular team meetings and open communication**  
+  Weekly meetings (every Monday), along with additional meetings when needed, helped keep everyone aligned on priorities and expectations for the week.
+- **Open communication on Discord**  
+  Using Discord as a primary communication channel worked well for quick questions, updates, and coordination outside of meetings.
+
+### Start Doing
+- **Keeping meetings short and time-boxed**  
+  Focus and energy tend to drop after about 45 minutes. In future sprints, we should aim to keep meetings within 45–60 minutes. Shorter meetings may also make it easier to meet more frequently when needed.
+- **Assigning a meeting facilitator**  
+  Designating someone (often the PM) to help keep discussions on track would improve meeting efficiency and reduce time spent on lower-priority topics.
+
+### Stop Doing
+- **Letting discussions drift too far off-topic**  
+  While meetings were generally productive, some discussions lasted longer than necessary. Actively refocusing on the agenda would help make better use of everyone’s time.
+
+### Do More Of
+- **Validating tools and infrastructure earlier**  
+  For example, SonarQube was set up shortly after Sprint 1 due to an initial misunderstanding about the need to use the cloud version for public repositories. Clarifying such requirements earlier would help avoid small delays in the future.
+
+### Do Less Of
+- **Overloading single meetings with too many topics**  
+  Instead of addressing everything in one long meeting, we should favor shorter sessions or follow-ups when appropriate.
+
+### Action Items for Sprint 2
+- Limit weekly meetings to **a maximum of one hour**, with the goal of gradually reducing them to **45 minutes**.
+- Prefer shorter, focused meetings to allow for more frequent coordination if needed.
+- Ensure sprint retrospectives are completed **before** meetings with the TA/Product Owner.
+
+**Responsibility:**  
+The entire team shares responsibility for these improvements, with the Project Manager having the final responsibility for keeping meetings focused and ending them on time.
 
 ## Burndown Chart
-
 
 # Sprint 2 Summary
 
