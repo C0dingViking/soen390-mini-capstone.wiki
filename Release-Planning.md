@@ -23,10 +23,14 @@ Several developer tasks were completed as part of this work. These tasks were ne
   Focus and energy tend to drop after about 45 minutes. In future sprints, we should aim to keep meetings within 45–60 minutes. Shorter meetings may also make it easier to meet more frequently when needed.
 - **Assigning a meeting facilitator**  
   Designating someone (often the PM) to help keep discussions on track would improve meeting efficiency and reduce time spent on lower-priority topics.
+- **Create Discord threads for reviews in the *reviews* channel**  
+  Creating threads for individual reviews in Discord will ensure that comments and suggestions will not be lost within discussions for other reviews.
 
 ### Stop Doing
 - **Letting discussions drift too far off-topic**  
   While meetings were generally productive, some discussions lasted longer than necessary. Actively refocusing on the agenda would help make better use of everyone’s time.
+- **Using the improper Discord channels**  
+  While communication was open and respectful in the Discord server, some discussions were not conducted in the proper channels. Using the proper channels would make it easier to find past conversations and questions in the server.
 
 ### Do More Of
 - **Validating tools and infrastructure earlier**  
