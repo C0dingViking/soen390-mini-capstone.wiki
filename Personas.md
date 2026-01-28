@@ -1,47 +1,16 @@
 # Persona List
-1. [P01 - New Student](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p01---new-student)
-2. [P02 - Year 2 - 4 Student](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p02---year-2-4-student)
-3. [P03 - Professor](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p03---professor)
-4. [P04 - Visitor](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p04---visitor)
-5. [P05 - Public Transit/Shuttle User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p05---public-transitshuttle-user)
-6. [P06 - Bike Commuter](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p06---bike-commuter)
-7. [P07 - Older User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p07---older-person)
-8. [P08 - Physically Impaired User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p08---physically-impaired-user)
-9. [P09 - Colourblind User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p09---colourblind-user)
- 
-
+1. [P01 - Year 2 - 4 Student](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p01---year-2-4-student)
+2. [P02 - Professor](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p02---professor)
+3. [P03 - Visitor](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p03---visitor)
+4. [P04 - Public Transit/Shuttle User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p04---public-transitshuttle-user)
+5. [P05 - Bike Commuter](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p05---bike-commuter)
+6. [P06 - Older User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p06---older-person)
+7. [P07 - Physically Impaired User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p07---physically-impaired-user)
+8. [P08 - Colourblind User](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Personas#persona-p08---colourblind-user)
 
 ---
 
-# Persona P01 - New Student
-### Demographic
-Name: Sam Carter
-
-Age: 19
-
-Occupation: Undergraduate Student (1st Year)
-
-Industry: Social Sciences
-
-User Role: Primary 
-
-### Habits & Situational Context
-Sam Carter is a student that recently graduated from Vanier College, he was accepted into Concordia University. He relies primarily on public transport to get around and read online that a good way to prepare for university was to check out the campus before classes start [[1](https://www.campussims.com/how-to-prepare-for-your-first-week-of-classes/)]. Sam decides to plan a visit to Concordia’s downtown campus.
-
-### Pain Points
-Sam looked into the campus tours that Concordia offers but didn’t like how structured they were. He wants to check out nearby places to eat, sit in a couple of classrooms, and walk around the campus. 
-
-During the self-guided visit, Sam has a hard time finding one of the classrooms where he has a scheduled lecture and finding efficient routes between buildings. Additionally, he has no idea of nearby interest points like coffee shops or bathrooms.
-
-### Goals, Needs & Expectations
-The application needs to provide directions between buildings on the downtown campus, it should also be able to guide Sam to specific classrooms. Finally, the application should display nearby points of interest so he has an idea of what is available around him.
-
-
-[1] https://www.campussims.com/how-to-prepare-for-your-first-week-of-classes/ 
-
----
-
-# Persona P02 - Year 2-4 Student
+# Persona P01 - Year 2-4 Student
 ### Demographic
 Name: Jennifer Watson
 
@@ -66,7 +35,7 @@ The application needs to provide efficient, readable directions to get between c
 
 ---
 
-# Persona P03 - Professor
+# Persona P02 - Professor
 ### Demographic
 Name: Dr. Isabelle Tremblay
 
@@ -89,7 +58,7 @@ The application needs to provide the shortest and most efficient routes between 
 
 ---
 
-# Persona P04 - Visitor
+# Persona P03 - Visitor
 ### Demographic
 Name: Alex Morgan
 
@@ -102,19 +71,19 @@ Industry: Information Technology
 User Role: Secondary
 
 ### Habits & Situational Context
-Alex Morgan is a software engineer visiting Montreal who wants to explore Concordia after learning about its strong computer science reputation [[1](https://csrankings.org/#/index?soft&ca)]. As a visitor, he wants to independently navigate the downtown campus to see locations like the Hall building labs, and the Grey Nuns reading room.
+Alex Morgan is a software engineer visiting Montreal who wants to explore Concordia University’s downtown campus after learning about its strong computer science reputation. Alex prefers to navigate independently rather than participating in structured campus tours. He wants to walk through academic buildings, observe learning spaces such as classrooms and labs, and get a general sense of the campus environment without interrupting students or asking for directions. He relies on his phone to navigate unfamiliar environments and expects clear, on-demand guidance while moving around.
 
 ### Pain Points
-Alex enters the address to Concordia in google maps but lacks guidance once on campus. As a visitor, he prefers not to disrupt the students and chooses to explore independently. Relying on signage and addresses online, Alex navigates the campus inefficiently and without clear direction.
+Once Alex arrives at Concordia’s downtown campus, he experiences difficulty navigating the space despite successfully reaching the address using Google Maps. Finding specific classrooms, labs, and rooms within large academic buildings is confusing due to the lack of clear, campus-level guidance. Moving between buildings is inefficient, as existing navigation tools do not account for pedestrian routes within the campus. Alex also has limited awareness of nearby points of interest such as coffee shops, bathrooms, and study areas, which makes it harder for him to plan his visit. As a result, he relies heavily on physical signage and online maps that provide limited context and do not adequately support on-campus navigation.
 
 ### Goals, Needs & Expectations
-The application needs to provide clear directions to classrooms and points of interest, including information about the departments they belong to. Additionally, it should be easy to use and require no account or setup for quick, frictionless access to visitors.
+Alex expects the application to provide clear and reliable directions between buildings across the downtown campus, allowing him to move efficiently without confusion. He needs the ability to navigate directly to specific classrooms, labs, and rooms within buildings in order to explore academic spaces independently. The application should also surface nearby points of interest to help him understand what amenities are available during his visit. Additionally, Alex expects contextual information about campus locations, such as department affiliation and building purpose, to better understand the environment he is exploring. The overall experience should be intuitive, quick to use, and require no account setup to ensure a smooth and frictionless visit.
 
 [1] https://csrankings.org/#/index?soft&ca 
 
 ---
 
-# Persona P05 - Public Transit/Shuttle User
+# Persona P04 - Public Transit/Shuttle User
 ### Demographic
 Name: Evan Sharp
 
@@ -139,7 +108,7 @@ The application must be able to guide the user between classes inside buildings,
 
 ---
 
-# Persona P06 - Bike Commuter
+# Persona P05 - Bike Commuter
 ### Demographic
 Name: Jane Mary
 
@@ -165,7 +134,7 @@ The application needs to provide directions between Loyola and SGW using a bike 
 
 ---
 
-# Persona P07 - Older Person
+# Persona P06 - Older Person
 ### Demographic
 Name: John Williams
 
@@ -190,7 +159,7 @@ The app needs to have a user-friendly experience for people with low vision [[1]
 
 ---
 
-# Persona P08 - Physically Impaired User
+# Persona P07 - Physically Impaired User
 ### Demographic
 Name: Jean Cook
 
@@ -213,7 +182,7 @@ The application must provide improved accessibility information such as the loca
 
 ---
 
-# Persona P09 - Colourblind User
+# Persona P08 - Colourblind User
 ### Demographic
 Name: Steven Nguyen
 
