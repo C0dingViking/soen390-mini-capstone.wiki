@@ -178,13 +178,13 @@ Industry: Math
 User Role: Secondary
 
 ### Habits & Situational Context
-John Williams is a retired math professor, he’d like to visit Concordia to catch up with some past colleagues. John has a difficult time walking long distances so routes need to be efficient. His difficulty with vision requires apps to have big and fonts and must be responsive enough to use on his older phone.
+John Williams is a retired math professor, he’d like to visit Concordia to catch up with some past colleagues. John has a difficult time walking long distances so routes need to be efficient. His difficulty with vision requires apps to be responsive with big fonts and icons when used on his large phone.
 
 ### Pain Points
 Currently there’s no way for him to find efficient routes to the offices of his colleagues, he finds himself taking inefficient routes. Additionally, navigating websites to find addresses is not easy and requires him to constantly switch between Google Maps and the school website to type long addresses.
 
 ### Goals, Needs & Expectations
-The app needs to have a user-friendly experience for people with low vision [[1](https://guarana-technologies.com/blog/ux-design-for-users-with-visual-disabilities)]. It needs to clearly identify Concordia buildings and be able to find efficient directions between them. Furthermore, it should provide directions to classes and offices within a building. The app must also be responsive on older hardware making it accessible to more users. On days where John is having a hard time climbing stairs, he needs to know where elevators are located.
+The app needs to have a user-friendly experience for people with low vision [[1](https://guarana-technologies.com/blog/ux-design-for-users-with-visual-disabilities)]. It needs to clearly identify Concordia buildings and be able to find efficient directions between them. Furthermore, it should provide directions to classes and offices within a building. The app must also be responsive to big phones making it accessible to more users. On days where John is having a hard time climbing stairs, he needs to know where elevators are located.
 
 [1] https://guarana-technologies.com/blog/ux-design-for-users-with-visual-disabilities 
 
