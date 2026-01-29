@@ -49,8 +49,8 @@ Several developer tasks were completed as part of this work. These tasks were ne
 The entire team shares responsibility for these improvements, with the Project Manager having the final responsibility for keeping meetings focused and ending them on time.
 
 ## Burndown Chart
-<p align="center">
-    <img width="95%" height="auto" alt="Sprint1 burndown chart" src="https://github.com/user-attachments/assets/142a57b9-b64e-43f7-bf0f-5d6f8d56b42a" />
+<p align="center">  
+    <img width="60%" height="auto alt="Sprint1 burndown chart" src="https://github.com/user-attachments/assets/310618c8-6c2b-4343-8cfb-97be114cea9f" />
 </p>
 
 > The User Stories completed in this burndown chart are only dev related user stories.
