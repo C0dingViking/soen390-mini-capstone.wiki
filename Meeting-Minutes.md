@@ -47,3 +47,37 @@
     - **Answer:** the floor plans provided are sufficient but some of them might be more detailed than others. Indoor maps need to be consistent, hence some provided plans might need to be upgraded.
   - Do we need an acceptance test per user story or per EPIC?
     - **Answer:** acceptance tests should cover all user stories but one per epic is enough. We should therefore aim for one per user story.
+
+# January 23rd, 2026
+
+**Meeting Type:** Review Mockups for Sprint 2 Features
+
+**Attendees:** Most of the team 
+
+- Reviewed the mockups for [EPIC-1](https://github.com/C0dingViking/soen390-mini-capstone/issues/13) user stories.  
+  - Changed the background color to Concordia's recommended gold  
+  - Changed the justification of the text to left aligned  
+
+- Next meetings:
+  - Monday, Jan 26th @ 6pm $\Rightarrow$ first meeting with TA, followed by Sprint retrospective
+
+# January 26th, 2026
+
+**Meeting Type:** Meeting with Product Owner + Weekly Team Meeting
+
+**Attendees:** All team members
+
+- Reviewed Sprint 1 with the Product Owner, these suggestions were made by the PO:
+  - We have to do the retrospective before the meeting with the TA
+  - Add opening hours of building, and metro access nearby 
+  - Black icons in navigation bar need better contrast
+  - Combine personas where possible
+
+- Assigned tasks/user stories for Sprint 2
+
+- It was mentioned that the professor prioritizes: 
+  - Bug reports $\Rightarrow$ we should not hide bugs. The professor likes to see that we are aware of bugs and worked to fix them.
+  - Key areas to improve $\Rightarrow$ we should openly talk about areas that need to be improved in the sprint retrospective. We should not be afraid to mention if any process did not go well and what we plan to do to make it better in the future.
+
+- Next meetings:
+  - Monday, Feb 2nd @ 6pm $\Rightarrow$ weekly team meeting + planning Sprint 3 
