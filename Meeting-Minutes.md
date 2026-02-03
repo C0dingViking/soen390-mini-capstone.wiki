@@ -81,3 +81,21 @@
 
 - Next meetings:
   - Monday, Feb 2nd @ 6pm $\Rightarrow$ weekly team meeting + planning Sprint 3 
+
+# Febuary 2nd, 2026
+
+**Meeting Type:** Sprint 3 Planning
+
+**Attendees**: Everyone but Andrii
+
+- Played planning poker to determine the story points for User Stories 2.3 to 3.2
+  - Determined the priority for those user stories at the same time
+
+- Clarified the remaining work for Sprint 2
+
+- Questions to be asked:
+  - Does the shuttle service need to be considered as public transportation or can it remain it's own transportation method ?
+  - If it needs to be considered as public transportation, does it need to be considered when finding the shortest route?
+
+- Next meetings:
+  - Monday, Feb 9nd @ 6pm $\Rightarrow$ weekly team meeting
