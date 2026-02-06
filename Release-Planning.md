@@ -59,6 +59,65 @@ The entire team shares responsibility for these improvements, with the Project M
 
 ## Sprint Retrospective
 
+This sprint focused on setting up the core functionality of the mobile application, specifically the campus map and building outlines. Much of the work involved establishing the technical foundation required for future feature development.
+
+|User Story ID|Planned USP|Status| Notes|
+|:------|:----:|:------:|:--------------|
+|US-1.1|5|Completed||
+|US-1.2|3|Completed||
+|US-1.3|2|Completed||
+|US-1.4|3|||
+|US-1.5|5|||
+|US-2.1|3|||
+|US-2.2|2|||
+
+**Sprint 2 velocity: **. 
+
+### Keep Doing
+- **Regular team meetings and open communication**  
+  Weekly meetings and additional check-ins when needed helped keep the team aligned.
+- **Using Discord for ongoing communication**  
+  Discord proved effective for coordination, quick questions, and updates.
+- **Using threads to separate discussions**  
+  Threads helped reduce clutter and made conversations easier to follow.
+- **Keeping meetings within one hour**  
+  Meetings stayed within the one-hour limit, improving focus and productivity.
+
+### Start Doing
+- **Actively managing issues in GitHub Projects**  
+  Developers should consistently move their assigned issues to the correct columns to reflect their current status.
+- **Generating and sharing Gantt charts**  
+  Gantt charts should be created and shared with the entire team to clarify task order and dependencies, allowing better sprint planning and purposeful waiting on dependent tasks.
+- **Sharing screens when discussing story points**  
+  The team lead should share their screen during story point discussions so all members can clearly follow along.
+- **Proactively notifying PR reviewers**  
+  Developers should directly ping assigned reviewers outside of Discord threads to reduce delays caused by unnoticed review requests.
+
+### Stop Doing
+- **Waiting until near the end of the sprint to complete tasks**  
+  Delaying work increases risk and reduces flexibility when issues arise.
+
+### Do More Of
+- **Following up on assigned tasks during the sprint**  
+  Regular check-ins on task progress will help identify blockers earlier and reduce last-minute work.
+
+### Do Less Of
+- **Assuming tasks are progressing without verification**  
+  Relying on updates in GitHub and brief check-ins will reduce uncertainty and misalignment.
+
+### Action Items for Sprint 3
+- **Regularly update issue status** in the GitHub Project.
+- Create and share a **Gantt chart** outlining task order and dependencies.
+- Add a **“Pending PO approval” column** to the GitHub Projects board.
+- Encourage developers to **complete tasks earlier in the sprint**.
+- Have the team lead **share their screen during story point discussions**.
+- Require developers to **directly notify assigned PR reviewers** to reduce review delays.
+- Continue keeping meetings **within one hour** and using Discord threads for discussions.
+
+**Responsibility:**  
+The entire team shares responsibility for implementing these improvements, with the Project Manager responsible for facilitating meetings, ensuring action items are followed, and maintaining overall sprint focus.
+
+
 ## Burndown Chart
 
 
