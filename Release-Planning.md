@@ -66,8 +66,8 @@ This sprint focused on setting up the core functionality of the mobile applicati
 |US-1.1|5|Completed||
 |US-1.2|3|Completed||
 |US-1.3|2|Completed||
-|US-1.4|3|||
-|US-1.5|5|||
+|US-1.4|3|Completed||
+|US-1.5|5|Completed||
 |US-2.1|3|||
 |US-2.2|2|||
 
