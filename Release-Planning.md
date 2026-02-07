@@ -108,6 +108,7 @@ This sprint focused on setting up the core functionality of the mobile applicati
 ### Action Items for Sprint 3
 - **Regularly update issue status** in the GitHub Project.
 - Create and share a **Gantt chart** outlining task order and dependencies.
+- Set up a code formatter that would execute automatically to reduce formatting overhead.
 - Add a **“Pending PO approval” column** to the GitHub Projects board.
 - Encourage developers to **complete tasks earlier in the sprint**.
 - Have the team lead **share their screen during story point discussions**.
