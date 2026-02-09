@@ -1,41 +1,9 @@
 # Release 1
 
-## Sprint 1 Bug Reports
-
-1.
-2.
-3.
-
-## Sprint 2 Bug Reports
-
-1.
-2.
-3.
+[Bug reports](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20label%3Abug%20(milestone%3A%22Sprint%201%22%20OR%20milestone%3A%22Sprint%202%22)) for Sprint 1 and Sprint 2.
 
 # Release 2
 
-## Sprint 3 Bug Reports
-
-1.
-2.
-3.
-
-## Sprint 4 Bug Reports
-
-1.
-2.
-3.
 
 # Release 3
 
-## Sprint 5 Bug Reports
-
-1.
-2.
-3.
-
-## Sprint 6 Bug Reports
-
-1.
-2.
-3.
