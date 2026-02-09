@@ -68,10 +68,11 @@ This sprint focused on setting up the core functionality of the mobile applicati
 |US-1.3|2|Completed||
 |US-1.4|3|Completed||
 |US-1.5|5|Completed||
-|US-2.1|3|||
-|US-2.2|2|||
+|US-2.1|3|Pushed to Sprint 3|PR was opened the day of the release's due date, but was not addressed in time to be merged|
+|US-2.2|2|Pushed to Sprint 3|PR was opened the day prior to the release's due date, but was not addressed in time to be merged|
+|Total|23|18||
 
-**Sprint 2 velocity: **. 
+**Sprint 2 velocity: 18** (18 of 23 story points were completed, 5 were pushed to the next sprint)
 
 ### Keep Doing
 - **Regular team meetings and open communication**  
@@ -121,6 +122,9 @@ The entire team shares responsibility for implementing these improvements, with 
 
 ## Burndown Chart
 
+<p align="center>
+
+</p>
 
 # Sprint 3 Summary
 
@@ -128,6 +132,7 @@ The entire team shares responsibility for implementing these improvements, with 
 
 ## Burndown Chart
 
+<img width="60%" height="auto" alt="BurndownChart_Sprint2" src="https://github.com/user-attachments/assets/3f549d4e-bee9-446a-99c7-fa678dc1bbeb" />
 
 # Sprint 4 Summary
 
