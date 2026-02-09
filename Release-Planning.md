@@ -123,7 +123,7 @@ The entire team shares responsibility for implementing these improvements, with 
 ## Burndown Chart
 
 <p align="center>
-
+  <img width="60%" height="auto" alt="BurndownChart_Sprint2" src="https://github.com/user-attachments/assets/b11e5098-17a8-47e9-b177-c2b9aaa52cbf" />
 </p>
 
 # Sprint 3 Summary
@@ -131,8 +131,6 @@ The entire team shares responsibility for implementing these improvements, with 
 ## Sprint Retrospective
 
 ## Burndown Chart
-
-<img width="60%" height="auto" alt="BurndownChart_Sprint2" src="https://github.com/user-attachments/assets/3f549d4e-bee9-446a-99c7-fa678dc1bbeb" />
 
 # Sprint 4 Summary
 
