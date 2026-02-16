@@ -82,7 +82,7 @@
 - Next meetings:
   - Monday, Feb 2nd @ 6pm $\Rightarrow$ weekly team meeting + planning Sprint 3 
 
-# Febuary 2nd, 2026
+# February 2nd, 2026
 
 **Meeting Type:** Sprint 3 Planning
 
@@ -99,3 +99,50 @@
 
 - Next meetings:
   - Monday, Feb 9nd @ 6pm $\Rightarrow$ weekly team meeting
+
+# February 9th, 2026
+
+**Meeting Type:** Follow up with PO and weekly team meeting
+
+**Attendees**: Everyone
+
+- Reviewed all the acceptance tests with the PO
+  - They were all approved
+
+- Reviewed the mockups with the PO. Received the following recommendations:
+  - Make the direction line doted when transportation type is *walking*.
+  - When the transportation type is *public transportation*, the direction line should differentiate between modes and have visual clues to show switches (e.g. switch from bus 21 to bus 104).
+  - When the transportation type is the *Concordia shuttle bus*, the direction line should be a Concordia color to provide a visual clue that this is a Concordia provided service.
+  - For the *shuttle*, the waiting time should be included in the expected time since the shuttle is provided only a specific times.
+
+- PO would like to see discussions and votes about what topics should be included in the retrospective.
+
+- The team is on the right track (according to PO)
+
+- Discussed removing the proposed *calendar* page since it was not part of the requirements.
+  - Discussed what it should be replaced by.
+
+- Discussed the need of *dev stories* due to the amount of documentation needed for Sprint 3.
+
+- Questions to be asked:
+  - None
+
+- Next meetings:
+  - Monday, Feb 16th @ 7pm $\Rightarrow$ weekly team meeting
+
+# February 16th, 2026
+
+**Meeting Type:** Sprint 4 Planning
+
+**Attendees**: Everyone but Matthew
+
+- Played planning poker to determine the story points for User Stories x.y to x.y 
+  - Determined the priority for those user stories at the same time
+
+- Clarified the remaining work for Sprint 3
+
+- Questions to be asked:
+  - TBD
+
+- Next meetings:
+  - TBD
