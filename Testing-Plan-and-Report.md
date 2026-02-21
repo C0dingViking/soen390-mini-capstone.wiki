@@ -67,7 +67,7 @@ The metrics that will be gathered for analysis during the usability test can be 
 ### Task-Based Metrics
 
 * **Success Rate**: the percentage of test goals a user can complete successfully without assistance. For an unmoderated test, success is defined as completing a test without an error (see next point).
-* **Error Rate**: the percentage of errors made during a test versus the required actions. An error in this context is defined as an unneeded step performed by the user that doesn't help them complete the test goal(e.g. Misinterpreting an icon and clicking the wrong button).
+* **Error Rate**: the percentage of errors made during a test versus the required actions. An error in this context is defined as an unneeded step performed by the user that doesn't help them complete the test goal (e.g. Misinterpreting an icon and clicking the wrong button).
 * **Time Spent**: the time spent completing each task goal.
 
 ### Observations
