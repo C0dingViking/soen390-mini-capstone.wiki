@@ -62,11 +62,73 @@ https://github.com/user-attachments/assets/257d160a-9a76-4180-baac-40cbb31e39c2
 
 ## Metrics
 
+The metrics that will be gathered for analysis during the usability test can be split into three different categories:
+
+### Task-Based Metrics
+
+* **Success Rate**: the percentage of test goals a user can complete successfully without assistance. For an unmoderated test, success is defined as completing a test without an error.
+* **Error Rate**: the percentage of errors made during a test versus the required actions. An error in this context is defined as an unneeded step performed by the user that doesn't help them complete the test goal(e.g. Misinterpreting an icon and clicking the wrong button).
+* **Time Spent**: the time spent completing each task goal.
+
+### Observations
+
+The following metrics are _inferential notes_ to be taken by the observer. While they may not represent the user's opinion of the app, they are helpful to identify points in the app's functionality or behaviour that should be updated in future iterations.
+* **Points of Hesitation**: test steps that make the user hesitate or express uncertainty on how to proceed (Used to identify confusing design choices).
+* **Points of Frustration**: test steps that frustrate the user (Used to identify frustrating design choices).
+
+### User-Based Metrics
+
+* **User Satisfaction Rating**: a Likert scale rating for whether the user felt the app was satisfying to use to accomplish the test objectives (responses ranging from "I strongly agree to I strongly disagree").
+* **User Difficulty Score**: a Likert scale rating for whether the user felt the app was intuitive to use to accomplish the test objectives (responses ranging from "Very intuitive to Very unintuitive").
+
+In addition to these metrics, a general open-ended question should be asked to the test users allowing them to share any thoughts, comments, or criticisms about their experience. 
 
 ## Tools
 
+### Integrated SDK Tools
+
+We researched several tools that make use of software integration to gather detailed analytics about user behaviour when viewing the app. One of the biggest contenders was **UXCam**, a service specially designed for UX analysis. They offer incredibly useful tools such as screen recordings, a timeline of user gestures, screen analytics, heatmaps, and more. The report is then generated and accessed through their dashboard which allows for detailed analysis of each test session. All of these services are easily used in the app using a small code snippet from their Flutter plugin. Unfortunately, UXCam does not offer a suitable free tier or a student plan for their services, making it unusable in our context.
+
+The second option was to use **OpenReplay**, a similar tool to UXCam offering many of the same features. Their free plan allows access to both a self-hosted and cloud version of the service which has access to all of the tools they provide in a more limited capacity. Unfortunately, OpenReplay does not support Flutter natively and would not be suitable for mobile development.
+
+Other services with SDKs that were researched had potential, but largely were not usable due to lack of free resources for students.
+
+### Screen Recorder Tools
+
+We also researched several tools that provide screen recording of the user’s session and sometimes additional overlays to track gestures. These methods often require the user to set up the app’s test build APK on their device or make use of an emulator. The most popular option was **Maze**, which provides similar information as UXCam and OpenReplay but via their own app instead. For mobile testing, the test user would need to download Maze’s app and then join a study. It would then provide them tasks and record their interactions with the test build and provide a report to be analyzed. Unfortunately, their free plan does not provide access to the mobile app which decreases the efficiency of the test. The popular alternative is **Lookback**, a competitor that largely offers the same services as Maze with a mobile app. Lookback’s free trial is suitable for the project, offering 5 test sessions for free and data retention for up to 60 days, long enough to last the duration of the project’s usability tests.
+
+### Selected Option (Lookback)
+
+As mentioned, Lookback uses it's own app, Lookback Participate, to monitor a user session with the test build. For any mobile test, the test user would need to set-up the app's test APK on their own device and then join a session via the Participate app to get started. Lookback will then record the active session, including microphone and camera if permitted, and walk the user through a number of self-monitored tests. Lookback does not generate a report, meaning the video recordings of each session will need to reviewed by the test's organizer to gather the aforementioned metrics. Furthermore, unlike some paid tools, Lookback does not record metrics or track gestures for *unmoderated* tests. They must instead be inferred by the recordings collected in the test. If the test organizer needs gestures or taps recorded for their analysis, they must adapt their test to be moderated and be present for each session.
+
+The main motive behind using Lookback over a simpler solution like simple Zoom meetings is that it allows the test to be standardized for all users and conducted asynchronously. Allowing the users to complete the test whenever they please without the pressure of a moderator observing them allows them to take the test more honestly and encourage them to give critical feedback they may hesitate to give with company.
+
+Lookback's set-up process is easy and is done as follows:
+1. Create a new Lookback account using the [free trial](https://auth.lookback.io/register?hsLang=en).
+2. Create a new Organization for the team.
+3. In the dashboard, create a new project. 
+4. Click "Create new round" on the following screen. For the test type, select "Tasks" under the "Unmoderated" category. For the participants, choose the second option to invite users based on a URL.
+5. In the Tasks Setup Settings, configure the settings for the usability test. Ensure that the device requirements permits only Android devices.
+6. In the Tasks Test Setup, create the actual usability test. This includes each individual task that the user needs to complete (the user will be responsible for going back and forth between the test APK and Lookback Participate to progress through the test suite).
+7. Send the particpant link to each of the test users (up to 5 with the free plan).
+
+For the User-Based metrics, additional tasks should be created at the end of the test suite to ask the user to explain their answer to each question. Since Lookback provides no options for users typing feedback, it's easiest to ask them directly and have them explain themselves using their microphone or by screen sharing themselves typing into a notes app. 
+
+After a test user completes their test, a recording of their session can be found under Rounds > Tasks on the main dashboard for the project. These test sessions can be annotated with notes by the test conductor and used to create a report analyzing the metrics mentioned in the previous session. Note that with the free plan of Lookback, sessions cannot be exported and have an expiration date of 60 days. If needed, beyond 60 days, the test conductor should record or save the sessions and reports for future use. Once the project is complete, the test data should be destroyed to guarantee the data security to the test users. This can be done through Lookback by deleting the project.
 
 ## User Group Characteristics/Load Characteristics
+
+The usability test will prioritize the student experience as they are the main user base the application targets. If older testers or non-students make themselves available to take the usability test, they will be happily accepted and follow the same procedure as the others. 
+
+The overall group’s characteristics are as follows:
+* **Age**: 19 - 25.
+* **Gender**: Mixed.
+* **Language**: English.
+* **Profession**: Undergraduate students of any major.
+* **Technical Expertise**: baseline familiarity with using mobile devices and mapping software such as Google Maps, Apple Maps, or Waze.
+* **Platform**: Android.
+* **Campus Familiarity**: Mixed, ideally varying levels of familiarity.
+* **Accessibility Level**: No physical or visual impairments (aside from colourblindness).
 
 
 ## Test Results
