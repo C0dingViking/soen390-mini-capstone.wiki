@@ -116,6 +116,13 @@ For the User-Based metrics, additional tasks should be created at the end of the
 
 After a test user completes their test, a recording of their session can be found under Rounds > Tasks on the main dashboard for the project. These test sessions can be annotated with notes by the test organizer and used to create a report analyzing the metrics mentioned in the previous session. Note that with the free plan of Lookback, sessions cannot be exported and have an expiration date of 60 days. If needed beyond 60 days, the test organizer should record or save the sessions and any report they created for future use. Once the project is complete, the test data should be destroyed to guarantee the data security to the test users. This can be done through Lookback by deleting the project.
 
+### Test Step Design Template
+
+To aid in creating each test step, the following template can be used. This can help clarify under which conditions a user can fail a test case.
+|Test Step|Test Title|Test Description|Expected Nb. Steps|Max Time Expected|Expected Difficulty|Notes|
+|:--------|:--------:|:--------------:|:-----------------|:----------------|:------------------|:----|
+| 1 | Navigate to Hall| Click the search bar and select Hall as the destination. | 3 | 15s | Easy | | 
+
 ## User Group Characteristics/Load Characteristics
 
 The usability test will prioritize the student experience as they are the main user base the application targets. If older testers or non-students make themselves available to take the usability test, they will be happily accepted and follow the same procedure as the others. 
