@@ -186,9 +186,9 @@ The entire team shares responsibility for implementing these improvements.
 The Project Manager is specifically responsible for ensuring that all team members complete their daily check-ups, ideally around 7 PM each day.
 
 ## Burndown Chart
-
+<p align="center">
 <img width="60%" height="auto" alt="BurndownChart_Sprint3" src="https://github.com/user-attachments/assets/c7029887-5b3f-430a-9ff9-ca56af144faf" />
-
+</p>
 
 # Sprint 4 Summary
 
