@@ -128,6 +128,8 @@ The entire team shares responsibility for implementing these improvements, with 
 
 # Sprint 3 Summary
 
+## Sprint Retrospective
+
 |User Story ID|Planned USP|Status| Notes|
 |:------|:----:|:------:|:--------------|
 |US-2.1|3|Completed||
@@ -142,7 +144,46 @@ The entire team shares responsibility for implementing these improvements, with 
 
 **Sprint 3 Velocity: 20** (20 of 28 story points were completed, 2 US's were pushed to the next sprint)
 
-## Sprint Retrospective
+This sprint focused on implementing outdoor directions and the login functionality for the mobile application. Much of the work involved building the features that allow users to navigate between campus locations while securely accessing their accounts.
+
+### Keep Doing
+- **Regular team meetings and open communication**  
+  Weekly meetings and additional check-ins when needed helped keep the team aligned.
+- **Generating and sharing Gantt charts**  
+  This helps determine which User Stories needed to be completed first.
+- **Starting work as soon as possible**  
+  Starting to work on User Stories as soon as possible increased our velocity.
+
+
+### Start Doing
+- **Active progress reports**  
+  Developers should report their daily or bi-daily progress on a task on discord. This will replace Scrum stand-ups that cannot be conducted do to the size of the team.
+- **Assign all work to be completed**
+  All issues (both user and dev stories) that are to be completed during the Sprint should be assigned before the start of the Sprint.
+
+### Stop Doing
+- **Minimizing the importance of dev stories**
+  Developers should stop pushing back dev stories just because they aren’t strictly in the requirements.
+
+### Do More Of
+-  **Simple daily follow-ups**  
+  A brief daily message from each team member about what was completed that day can help keep everyone aligned and maintain visibility on progress.
+
+### Do Less Of
+- **Un-managed GitHub project issues**  
+  Developers should ensure that issues on the GitHub project are actively managed, updated, and tracked, so that tasks don’t slip through the cracks.
+
+### Action Items for Sprint 3
+- **Send brief daily updates**  
+  Each team member posts a short message about what they completed that day to keep everyone aligned.
+- **Assign all dev and user stories before sprint start**  
+  Ensure every task to be completed in the sprint is assigned in advance to avoid confusion and delays.
+- **Actively manage GitHub project issues**  
+  Developers should regularly update the status of issues, move them on the board, and close completed tasks to maintain project visibility.
+
+**Responsibility:**  
+The entire team shares responsibility for implementing these improvements.  
+The Project Manager is specifically responsible for ensuring that all team members complete their daily check-ups, ideally around 7 PM each day.
 
 ## Burndown Chart
 
