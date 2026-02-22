@@ -72,7 +72,7 @@ This sprint focused on setting up the core functionality of the mobile applicati
 |US-2.2|2|Pushed to Sprint 3|PR was opened the day prior to the release's due date, but was not addressed in time to be merged|
 |Total|23|18||
 
-**Sprint 2 velocity: 18** (18 of 23 story points were completed, 5 were pushed to the next sprint)
+**Sprint 2 velocity: 18** (18 of 23 story points were completed, 2 were pushed to the next sprint)
 
 ### Keep Doing
 - **Regular team meetings and open communication**  
@@ -128,9 +128,26 @@ The entire team shares responsibility for implementing these improvements, with 
 
 # Sprint 3 Summary
 
+|User Story ID|Planned USP|Status| Notes|
+|:------|:----:|:------:|:--------------|
+|US-2.1|3|Completed||
+|US-2.2|2|Completed||
+|US-2.3|3|Completed||
+|US-2.4|1|Completed||
+|US-2.5|3|Completed||
+|US-2.6|5|Pushed to Sprint 4|The User Story was not started on the day of the end of the Sprint so it was pushed back|
+|US-3.1|8|Completed|Took longer than planned to completed due to difficulties setting up dependencies and testing|
+|US-3.2|3|Pushed to Sprint 4|This US was blocked by 3.1, since 3.1 took so long, 3.2 was pushed back|
+|Total|28|20||
+
+**Sprint 3 Velocity: 20** (20 of 28 story points were completed, 2 US's were pushed to the next sprint)
+
 ## Sprint Retrospective
 
 ## Burndown Chart
+
+<img width="60%" height="auto" alt="BurndownChart_Sprint3" src="https://github.com/user-attachments/assets/c7029887-5b3f-430a-9ff9-ca56af144faf" />
+
 
 # Sprint 4 Summary
 
