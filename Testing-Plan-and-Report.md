@@ -1,5 +1,21 @@
 # Unit Testing
 
+## Test Reports
+
+### Sprint 2
+
+The report for Sprint 2 can be found as an html page under [docs/sprint2_test_report](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-3/docs/sprint2_test_report/test-report.html). The file needs to be downloaded and opened in a browser to be viewed.
+> This report was generated after the end of Sprint 2 (February 22nd). However, it was generated only using code from Sprint 1 and 2. This report is also in a different format due to it being generated locally instead of on our CI.
+
+### Sprint 3
+
+The report for Sprint 3 can currently be found as an artifact at this [link](https://github.com/C0dingViking/soen390-mini-capstone/runs/64477512517#r0).  
+A snippet can be found below.
+
+<p align="center">
+  <img width="85%" height="auto" alt="Sprint 3 test report" src="https://github.com/user-attachments/assets/da8a60c2-6e05-4edd-b8f4-f62326f6f070" />
+</p>
+
 ## Tools
 
 We are using the following tools for unit testing in our Flutter project:
@@ -41,7 +57,13 @@ This strategy ensures that the core logic and data handling in the project are t
 ## Sprint 2 Code Coverage
 
 <p align="center">
-<img width="85%" height="auto" alt="2026-02-09-112626_hyprshot" src="https://github.com/user-attachments/assets/e6ae38cd-0f70-4db3-95bb-398188f9a2c0" />
+  <img width="85%" height="auto" alt="Sprint 2 Code Coverage" src="https://github.com/user-attachments/assets/e6ae38cd-0f70-4db3-95bb-398188f9a2c0" />
+</p>
+
+## Sprint 3 Code Coverage
+
+<p align="center">
+  <img width="85%" height="auto" alt="Sprint 3 Code Coverage" src="https://github.com/user-attachments/assets/f3096c16-5092-487c-b82e-8535564339a0" />
 </p>
 
 # Acceptance Testing
@@ -49,6 +71,7 @@ This strategy ensures that the core logic and data handling in the project are t
 |Sprint|Link to Acceptance Test Issues|
 |:------:|:----------:|
 |Sprint 2| [Sprint 2 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3A%22acceptance%20test%22)|
+|Sprint 3| [Sprint 3 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%203%22%20sort%3Acreated-asc)|
 
 
 # System/E2E Tests
