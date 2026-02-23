@@ -19,7 +19,28 @@ No refactoring completed during Sprint 1.
 |Rename Field|https://github.com/C0dingViking/soen390-mini-capstone/commit/35ba831a3269f827db684628db4db9076a18defb#diff-bbeb8fd535783b051020b2283178738051c836d5192caacb6ac4cf62663f4e46R16|
 
 # Sprint 3
-
+|Refactoring Type|Commit|
+|:--|:--|
+|Rename Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/4f17a2c7e486272f1cc837081b625372a8526fc3#diff-bbeb8fd535783b051020b2283178738051c836d5192caacb6ac4cf62663f4e46L28-R41|
+|Rename Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/4f17a2c7e486272f1cc837081b625372a8526fc3#diff-bbeb8fd535783b051020b2283178738051c836d5192caacb6ac4cf62663f4e46L23-R35|
+|Change Function Declaration |https://github.com/C0dingViking/soen390-mini-capstone/commit/4463b916bef71bf3368f32133f7259613a3a875f#diff-6d7e3ac84489ff7473e60b0c43e198f46cc822ca66bf256a1a5b2a583dea3f3cL20-R20|
+|Change Function Declaration |https://github.com/C0dingViking/soen390-mini-capstone/commit/06061b568266432aa4e5c24b1d2ab1d31748e28a#diff-6d7e3ac84489ff7473e60b0c43e198f46cc822ca66bf256a1a5b2a583dea3f3cL23-R23|
+|Rename Variable |https://github.com/C0dingViking/soen390-mini-capstone/commit/603be4c67fb9f9747b6f7085884bd57cc86fcc36#diff-8f83a3c8c73f30169605d6e6bbb53b802b028a7bd24bad4b808c67095765ae64L21-R23|
+|Extract Function |https://github.com/C0dingViking/soen390-mini-capstone/commit/2d3492cd739c87705c60d4cad0b4082204bbcbfd#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303L45-R52|
+|Extract Function |https://github.com/C0dingViking/soen390-mini-capstone/commit/2d3492cd739c87705c60d4cad0b4082204bbcbfd#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303L68-R61|
+|Extract Function |https://github.com/C0dingViking/soen390-mini-capstone/commit/2d3492cd739c87705c60d4cad0b4082204bbcbfd#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303L68-L86|
+|Extract Function(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/2d3492cd739c87705c60d4cad0b4082204bbcbfd#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303R63-R70|
+|Extract Functions(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/012390e926c8256aa21bb2c09bc0cbf6470e61c5|
+|Rename Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-265d12c260f1aa7252733ac59c536de8757ffa0fc36ec3c1f8eaab47ebe8182cL50-R51|
+|Rename Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303L81-R80|
+|Move Method |[section 1](https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303L199-L211) & [section 2](https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-f6c815885c921d6a593e2cfefd036974e7d6bd1fa18464eb6f51aefe1db761c4R9-R19)|
+|Rename Variable |https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-ffb27c197bfeb0d3af070e439ba5251d92bb59062715987ac333ff9f3890c40aL12-R12|
+|Rename Variable |https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-ffb27c197bfeb0d3af070e439ba5251d92bb59062715987ac333ff9f3890c40aL18-R19|
+|Rename Variable |https://github.com/C0dingViking/soen390-mini-capstone/commit/b15e179aa502dfc86b39cac732de71a0cb603a28#diff-ffb27c197bfeb0d3af070e439ba5251d92bb59062715987ac333ff9f3890c40aL18-R19|
+|Extract Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/05b469ec5b467272c6c6d027bf5be7e5a8c006e9#diff-567a15385f2a75d24eaf5b21359917004afc3678f19cafa990ef778b0adb5c28R108-R125|
+|Extract Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/05b469ec5b467272c6c6d027bf5be7e5a8c006e9#diff-3ae44c3ae07544946701bf5a54c76dd6c88d926c5e64ab5c46e8064f56ed8b8cR7-R10|
+|Extract Variable(s) |https://github.com/C0dingViking/soen390-mini-capstone/commit/25ac75144c0054dc2a55dc6d39dd928523cc1b6c#diff-891b8f827f04314529f61556522dc0dec3feb9fcfe100f0d1f4a8eacf49f0303R10-R11|
+|Rename Variable| https://github.com/C0dingViking/soen390-mini-capstone/commit/25ac75144c0054dc2a55dc6d39dd928523cc1b6c#diff-c0b7f9c8b13fa48a3af03c46ab40a193f08a595be0c1615cda23f4cae7a27fdfL80-R80|
 
 # Sprint 4
 
