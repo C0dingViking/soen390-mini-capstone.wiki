@@ -5,6 +5,9 @@
 
 # Sprint 3
 
+<p align="center">
+  <img width="85%" height="auto alt="Sprint 3 Overall Sonar Summary src="https://github.com/user-attachments/assets/bd9192af-b4c9-4de9-825e-5b9e0ba26836" />
+</p>
 
 # Sprint 4
 
