@@ -162,7 +162,7 @@ This sprint focused on implementing outdoor directions and the login functionali
   All issues (both user and dev stories) that are to be completed during the Sprint should be assigned before the start of the Sprint.
 
 ### Stop Doing
-- **Minimizing the importance of dev stories**
+- **Minimizing the importance of dev stories**.
   Developers should stop pushing back dev stories just because they aren’t strictly in the requirements.
 
 ### Do More Of
