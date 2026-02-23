@@ -96,6 +96,8 @@ Services and repositories have a many-to-many relationship. A single Repository 
 
 # Design Patterns
 
+## Design Pattern Investigation
+[Design Pattern Investigation](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Design-Pattern-Investigation)
 
 # External Libraries
 
