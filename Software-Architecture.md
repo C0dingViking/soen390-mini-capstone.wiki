@@ -96,6 +96,32 @@ Services and repositories have a many-to-many relationship. A single Repository 
 
 # Design Patterns
 
+## Implemented Design Patterns
+
+### Singleton (GoF)
+
+The singleton pattern is used for our ```LocationService``` which serves as a listener for the device's location. This decision was made since ```Location``` should have a single source of truth. Having more instances of this service would not only lead to performance issues, but also lead to inconsistencies between the listeners of the device's location. This design pattern is crucial to the scalability of our application since it reduces code bloat and ensures that any class using ```LocationService``` as a dependency has consistent data.
+
+### Adapter (GoF)
+
+The adapter pattern is deployed throughout the project and allows us to convert between JSON and domain objects. This is important when using external APIs such as the ```Concordia Open Data API``` or ```Google APIs```. It allows us to decouple the core domain model from external data formats that we cannot control. It improves maintainability, reliability, and testability since the adapter is modular and can be tested independently. As our project scales and adds services, it's important that we don't increase coupling with external services and maintain control.
+
+### Observer (GoF)
+
+The observer pattern is used for Google authentication to fetch calendar data. Different widgets subscribe to the ```LoginViewModel``` in order to get notified of state changes from Firebase auth. It allows components to be reactive without coupling components to improve testability and maintainability. This design pattern is important for the progression of our project as the pattern will allow for features to use a single state and isolate external services.
+
+### Publish-Subscribe Pattern (Concurrency)
+
+The pub-sub pattern is implemented with the publisher ```LocationService``` and its subscribers in ```HomeViewModel```. It allows the publisher to publish to multiple subscribers without tight coupling and without polling. It enables subscribers to get the same updates without modifying the publisher for different needs. As new subscribers may be needed, it will allow us to maintain the same publisher as features expand. This pattern supports scalability and maintainability.
+
+### Authorization Enforcer (Security)
+
+The authentication enforcer pattern is designed to prevent users from accessing features that require authentication. An example is the google calendar feature which requires google authentication before proceeding. As development continues, we need to ensure that this pattern is considered for protected features.
+
+### Least Privilege (Security)
+
+The least privilege pattern ensures that a user, process, or component is granted only the minimum permissions required to perform its intended function. In this project, ```LocationService``` enforces permission gating by explicitly checking for location access rather than assuming it has been granted, thereby protecting user privacy and preventing unauthorized data access. Similarly, the Google Calendar integration requests only the specific calendar OAuth scope instead of full Google account access, limiting exposure if credentials are compromised. By restricting permissions to only what is necessary, the system reduces the potential impact of security breaches and helps safeguard user data.
+
 ## Design Pattern Investigation
 [Design Pattern Investigation](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Design-Pattern-Investigation)
 
