@@ -137,7 +137,7 @@ The entire team shares responsibility for implementing these improvements, with 
 |US-2.3|3|Completed||
 |US-2.4|1|Completed||
 |US-2.5|3|Completed||
-|US-2.6|5|Pushed to Sprint 4|The User Story was not started on the day of the end of the Sprint so it was pushed back|
+|US-2.6|5|Pushed to Sprint 4|A [PR](https://github.com/C0dingViking/soen390-mini-capstone/pull/96) for the US was opened on the final day of the Sprint, but it was not resolved before the end of the sprint|
 |US-3.1|8|Completed|Took longer than planned to completed due to difficulties setting up dependencies and testing|
 |US-3.2|3|Pushed to Sprint 4|This US was blocked by 3.1, since 3.1 took so long, 3.2 was pushed back|
 |Total|28|20||
