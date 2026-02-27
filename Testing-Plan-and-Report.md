@@ -142,6 +142,7 @@ After a test user completes their test, a recording of their session can be foun
 ### Test Step Design Template
 
 To aid in creating each test step, the following template can be used. This can help clarify under which conditions a user can fail a test case.
+
 |Test Step|Test Title|Test Description|Expected Nb. Steps|Max Time Expected|Expected Difficulty|Notes|
 |:--------|:--------:|:--------------:|:-----------------|:----------------|:------------------|:----|
 | 1 | Navigate to Hall| Click the search bar and select Hall as the destination. | 3 | 15s | Easy | | 
@@ -160,6 +161,17 @@ The overall group’s characteristics are as follows:
 * **Campus Familiarity**: Mixed, ideally varying levels of familiarity.
 * **Accessibility Level**: No physical or visual impairments (aside from colourblindness).
 
+## Tests
+
+
+|Test Number|Test Title|Test Description|Expected Nb. Steps|Max Time Expected|Expected Difficulty|Notes|
+|:--|:-:|:-:|:--|:--|:--|:--|
+|1|Login|Open the app and log in using a valid Google account.|5|45s|Easy|User must have a Google account.|
+|2|Walking Route to JMSB|From current location, find a route to the JMSB building using **walking** mode.|3|45s|Easy|Ensure user can find the route's estimated time.|
+|3|Hall Building Opening Hours|Navigate to the Hall building’s info page and find tomorrow’s opening hours.|3|60s|Hard||
+|4|Biking Route to Webster Library|From current location, find a route to the Webster Library using **biking** mode.|3|60s|Medium|Ensure user can find the route's estimated time.|
+|5|Shuttle Route from Hall to Vanier Library|Plan a route from the Hall building (SGW) to Vanier Library (Loyola) using **Concordia shuttle** mode.|4|75s|Medium|Ensure user can find the route's estimated time.|
+|6|Future Public Transit Route to Vanier Extension|Plan a route to the Vanier Extension building from current location using **public transit** for 2 days from now, arriving at 10:00 AM.|4|90s|Hard|Ensure proposed departure time, estimated travel time, and route details are shown.|
 
 ## Test Results
 
