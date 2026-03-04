@@ -43,6 +43,18 @@ No refactoring completed during Sprint 1.
 |Rename Variable| https://github.com/C0dingViking/soen390-mini-capstone/commit/25ac75144c0054dc2a55dc6d39dd928523cc1b6c#diff-c0b7f9c8b13fa48a3af03c46ab40a193f08a595be0c1615cda23f4cae7a27fdfL80-R80|
 
 # Sprint 4
+|Refactoring Type|Commit|
+|:--|:--|
+|Rename Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/7dea9a44a9183d4d3a96a3f277aa1827ec9ef9a1#diff-27baf86424eba7afe14ab7e3e95e4daea669b59d66d7ab20fe63f1e2ff255649L23-R29 |
+|Rename Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/7dea9a44a9183d4d3a96a3f277aa1827ec9ef9a1#diff-27baf86424eba7afe14ab7e3e95e4daea669b59d66d7ab20fe63f1e2ff255649L59-R59 
+|Change Function Declaration|https://github.com/C0dingViking/soen390-mini-capstone/commit/7dea9a44a9183d4d3a96a3f277aa1827ec9ef9a1#diff-27baf86424eba7afe14ab7e3e95e4daea669b59d66d7ab20fe63f1e2ff255649L103-R103 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/7dea9a44a9183d4d3a96a3f277aa1827ec9ef9a1#diff-7fea2ecfa99cd61090d5f165d5e6054a72f1f0ff6c0e018d4efa9b29b545c4c6R35-L37 |
+|Extract Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/e36db95b85e4027d7aac9343578d5c8f320a16bc#diff-27baf86424eba7afe14ab7e3e95e4daea669b59d66d7ab20fe63f1e2ff255649L107-R115 |
+|Extract Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/275e12904a5395e9fe25b5cd14b5deb8318f5865#diff-dd2b342ee6b3b5cb548ffd3383680672e5a82263445cfeeddc67da0f38dcfd11R44-R68 |
+|Extract Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/d6ec9d4e69650820c8193c8a7226153f3cdc1301#diff-dd2b342ee6b3b5cb548ffd3383680672e5a82263445cfeeddc67da0f38dcfd11R81-R90 |
+|Extract Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/a8eb96036f5ac8febfafeb981372af0322c2c47c#diff-abde64a276e89f00c9dccb9365fb45f36287628ff5b35c2d9418848a9cbc9a20R32-R37 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/ba853c98da82e6f77805f9bcafd242238cf7d694#diff-620918e639c1682801052d5d26635ced7ed34707c6f88e343ef264e700727e8fL41 |
+
 
 
 # Sprint 5
