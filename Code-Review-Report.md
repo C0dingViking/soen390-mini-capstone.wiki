@@ -8,11 +8,11 @@
 
 # Release 2
 
-1.
-2.
-3.
-4.
-5.
+1. [#92](https://github.com/C0dingViking/soen390-mini-capstone/pull/92)
+2.  [#110](https://github.com/C0dingViking/soen390-mini-capstone/pull/110) 
+3. 
+4. 
+5. [#77](https://github.com/C0dingViking/soen390-mini-capstone/pull/77)
 
 # Release 3
 
