@@ -72,7 +72,7 @@ This strategy ensures that the core logic and data handling in the project are t
 |:------:|:----------:|
 |Sprint 2| [Sprint 2 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3A%22acceptance%20test%22)|
 |Sprint 3| [Sprint 3 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%203%22%20sort%3Acreated-asc)|
-
+|Sprint 4|[Sprint 4 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%204%22%20sort%3Acreated-asc)|
 
 # System/E2E Tests
 
