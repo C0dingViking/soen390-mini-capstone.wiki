@@ -76,8 +76,13 @@ This strategy ensures that the core logic and data handling in the project are t
 
 # System/E2E Tests
 
-## [US 1.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/8)
+The project uses the Patrol framework for end‑to‑end testing. A single Patrol e2e test typically takes around four minutes to run, and executing the full suite would significantly slow down CI feedback cycles. Instead, e2e tests are run manually or in dedicated workflows where their longer execution time is acceptable. Video recording for the corresponding user stories are presented below:
 
+## [US 1.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/8) [US 1.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/9) [US 1.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/10)
+
+[video]
+
+#### old (to remove later)
 https://github.com/user-attachments/assets/257d160a-9a76-4180-baac-40cbb31e39c2
 
 # Usability Testing
