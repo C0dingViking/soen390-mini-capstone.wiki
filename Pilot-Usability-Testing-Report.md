@@ -24,11 +24,9 @@
 
 - Concordia students have an easier time understanding the instructions since they often include building names and they are familiar with them
 
-> [!INFO]
+> [!NOTE]
 > This could be addressed by adding both the full name of the building, it's code and the campus code it is located in.
 > If the campus code is added, then they should be specified in the scenario to ensure non-Concordia users know what they mean to decrease confusion
-
-  
 
 ## Application Review
 
@@ -46,6 +44,7 @@
 - cannot set departure/arrival day
 - **Clickable markers get in the way** when trying to access the information page of buildings
 > [!IMPORTANT]
+> **Clickable Markers**  
 > Massive pain point for some users
 - Arrival time when specifying an arrival time is not correct (for public transit)
 - Search bar clears too easily
@@ -70,6 +69,11 @@
 - 
 ## Metrics
 
+> [!IMPORTANT]
+> **Error Rate Formula**  
+> Error rate was calculated as $\frac{\text{Nb. Errors}}{\text{Nb. Expected Steps}} \times 100$.  
+> This shows how error-prone a task is.
+
 ### Participant Nb. 1
 
 |Task Nb.|Completed w/out Error|Error Rate|Time Spent (seconds)|
@@ -81,12 +85,13 @@
 |5|N|25%|48|
 |6|Y|0%|51|
 
-> [!info] Empty  Task 1 Field
+> [!NOTE] 
+> **Empty  Task 1 Field**  
 > The user completed task 1 before starting the recording
 
-Success Rate = $\frac{2}{5} \times 100 = 40\%$
+Success Rate = $\frac{2}{5} \times 100 = 40$%
 
-Average Error Rate = $\frac{33+33+0+25+0}{5} = 18.2\%$
+Average Error Rate = $\frac{33+33+0+25+0}{5} = 18.2$%
 
 ### Participant Nb. 2
 
@@ -99,11 +104,12 @@ Average Error Rate = $\frac{33+33+0+25+0}{5} = 18.2\%$
 |5|Y|0%|53|
 |6|Y|0%|74|
 
-Success Rate = $\frac{6}{6} \times 100 = 100\%$
+Success Rate = $\frac{6}{6} \times 100 = 100$%
 
-Average Error Rate = $\frac{0}{6} = 0\%$
+Average Error Rate = $\frac{0}{6} = 0$%
 
-> [!info] Error Counting
+> [!NOTE] 
+> **Error Counting**  
 > Some errors were not counted as they were mistakes following the instructions for the usability tests. Once the instructions were properly understood, no mistakes were made.
 
 ### Participant Nb. 3
@@ -117,9 +123,9 @@ Average Error Rate = $\frac{0}{6} = 0\%$
 |5|N|25%|103|
 |6|Y|0%|61|
 
-Success Rate = $\frac{4}{6} \times 100 = 66\%$
+Success Rate = $\frac{4}{6} \times 100 = 66$%
 
-Average Error Rate = $\frac{66 + 25}{6} = 15.167\%$
+Average Error Rate = $\frac{66 + 25}{6} = 15.167$%
 
 ### Participant Nb. 4
 
@@ -132,9 +138,10 @@ Average Error Rate = $\frac{66 + 25}{6} = 15.167\%$
 |5|-|-|-|
 |6|-|-|-|
 
-> [!info] Empty Fields
+> [!NOTE] 
+> **Empty Fields**  
 > The user had unexpected bugs while completing the usability tests, hence some tasks could not be completed
 
-Success Rate = $\frac{1}{3} \times 100 = 33\%$  
+Success Rate = $\frac{1}{3} \times 100 = 33$%  
 
-Average Error Rate = $\frac{33 + 133}{3} = 55.33\%$
+Average Error Rate = $\frac{33 + 133}{3} = 55.33$%
