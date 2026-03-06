@@ -180,5 +180,21 @@ The overall group’s characteristics are as follows:
 
 ## Test Results
 
+### Pilot Session
+The full report for the pilot session can be read on the [Pilot Usability Test Report](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Pilot-Usability-Testing-Report) page of this wiki.
+
+#### Key Takeaways
+1. Instructions need a bit of polishing.
+	- They should include if setting a departure/arrival time is needed or not.
+	- They should include both the full building name and the building code such that non-Concordia users can understand the instructions.
+2. Having multiple links makes the set up process confusing.
+	- Sadly this is unavoidable, but the impacts of having multiple links can be minimized by putting all the links the user will need in one area.
+3. Users can select desired arrival/departure times, but they cannot select the day they desire. This decreases usability since users might want to plan future trips.
+4. The building information pages are difficult to find.
+	- This could be resolved by adding an extra access point to them via the hamburger menu.
+5. The clickable markers get in the way when trying to access the buildings information page.
+6. The android nav bar can get in the way of the UI. This could be resolved by:
+	- Adding padding to the bottom of the screen to account for the nav bar
+	- Making the nav bar visible only when swiping up from the bottom of the screen
 
 ## Analysis and Actions
