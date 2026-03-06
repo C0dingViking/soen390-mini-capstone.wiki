@@ -50,7 +50,7 @@ The entire team shares responsibility for these improvements, with the Project M
 
 ## Burndown Chart
 <p align="center">  
-    <img width="60%" height="auto alt="Sprint1 burndown chart" src="https://github.com/user-attachments/assets/310618c8-6c2b-4343-8cfb-97be114cea9f" />
+    <img width="60%" height="auto" alt="Sprint 1 burndown chart" src="https://github.com/user-attachments/assets/310618c8-6c2b-4343-8cfb-97be114cea9f" />
 </p>
 
 > The User Stories completed in this burndown chart are only dev related user stories.
@@ -119,7 +119,6 @@ This sprint focused on setting up the core functionality of the mobile applicati
 **Responsibility:**  
 The entire team shares responsibility for implementing these improvements, with the Project Manager responsible for facilitating meetings, ensuring action items are followed, and maintaining overall sprint focus.
 
-
 ## Burndown Chart
 
 <p align="center">
@@ -129,6 +128,8 @@ The entire team shares responsibility for implementing these improvements, with 
 # Sprint 3 Summary
 
 ## Sprint Retrospective
+
+This sprint focused on implementing outdoor directions and the login functionality for the mobile application. Much of the work involved building the features that allow users to navigate between campus locations while securely accessing their accounts.
 
 |User Story ID|Planned USP|Status| Notes|
 |:------|:----:|:------:|:--------------|
@@ -143,8 +144,6 @@ The entire team shares responsibility for implementing these improvements, with 
 |Total|28|20||
 
 **Sprint 3 Velocity: 20** (20 of 28 story points were completed, 2 US's were pushed to the next sprint)
-
-This sprint focused on implementing outdoor directions and the login functionality for the mobile application. Much of the work involved building the features that allow users to navigate between campus locations while securely accessing their accounts.
 
 ### Keep Doing
 - **Regular team meetings and open communication**  
@@ -193,6 +192,46 @@ The Project Manager is specifically responsible for ensuring that all team membe
 # Sprint 4 Summary
 
 ## Sprint Retrospective
+
+This sprint focused on integrating users’ calendars to identify their upcoming classes and provide directions to them using outdoor navigation. Much of the work involved connecting schedule information with the app’s navigation features, as well as adding indoor maps for select buildings to support future indoor navigation capabilities.
+
+
+|User Story ID|Planned USP|Status| Notes|
+|:------|:----:|:------:|:--------------|
+|US-2.6|5|Completed||
+|US-2.7|1|Completed|Introduced into Sprint 4 to address feedback provided by the PO|
+|US-2.8|1|Completed|Introduced into Sprint 4 to address feedback provided by the PO|
+|US-3.2|3|Completed||
+|US-3.3|3|Completed||
+|US-3.4|2|Completed||
+|US-4.1|13|Completed||
+|US-4.2|8|Pushed to Sprint 5|US-4.1 took longer than planned hence 4.2 was pushed back|
+|US-4.3|5|Pushed to Sprint 5|Blocked by US-4.2 which was pushed back|
+|US-4.6|5|Completed|Was completed at the same time as 4.1 despite not being originally planned|
+|Total|46|33|Might have over estimated the story points for some simpler tasks|
+
+**Sprint 4 Velocity: 33** (33 of 46 story points were completed, 2 US's were pushed to the next sprint)
+
+### Keep Doing
+- **Regular team meetings and open communication**  
+  Weekly meetings and additional check-ins when needed helped keep the team aligned.
+- **Starting work as soon as possible**  
+  Starting to work on User Stories as soon as possible increased our velocity.
+- **Assigning dev stories before the sprint starts**  
+  Assigning dev stories before the sprint starts helps ensure these tasks are not ignored.
+
+### Stop Doing
+
+### Do More Of
+- **Active retrospective participation**  
+  Developers should increase their participation as much as they can in the GitHub retrospective discussion to ensure the retrospectives are as complete as possible.
+
+### Do Less Of
+
+### Action Items for Sprint 5
+
+**Responsibility:**  
+The entire team shares responsibility for implementing these improvements.  
 
 ## Burndown Chart
 
