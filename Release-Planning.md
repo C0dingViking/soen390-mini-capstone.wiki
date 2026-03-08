@@ -220,21 +220,23 @@ This sprint focused on integrating users’ calendars to identify their upcoming
 - **Assigning dev stories before the sprint starts**  
   Assigning dev stories before the sprint starts helps ensure these tasks are not ignored.
 
-### Stop Doing
-
 ### Do More Of
 - **Active retrospective participation**  
   Developers should increase their participation as much as they can in the GitHub retrospective discussion to ensure the retrospectives are as complete as possible.
-
-### Do Less Of
+- **Active planning poker participation**
+  Developers should contribute to the scoring of the tasks (unless explicitly unable) and not depend on others' judgement for scoring.
 
 ### Action Items for Sprint 5
+- Start the retrospective discussion earlier in the sprint to enable active participation.
+- Ensure all members of the team vote during planning poker sessions and explain why they were unable to vote if that was the case.
 
 **Responsibility:**  
-The entire team shares responsibility for implementing these improvements.  
+The entire team shares responsibility for implementing these improvements. However, the team lead has to ensure they are implemented in a timely manner. 
 
 ## Burndown Chart
-
+<p align="center">
+  <img width="60%" height="auto" alt="Burndown Chart Sprint4" src="https://github.com/user-attachments/assets/e1bad398-ea61-49bc-9054-3ba95833b6da" />
+</p>
 
 # Sprint 5 Summary
 
