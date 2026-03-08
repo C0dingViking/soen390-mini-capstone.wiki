@@ -76,11 +76,40 @@ This strategy ensures that the core logic and data handling in the project are t
 
 # System/E2E Tests
 
-The project uses the Patrol framework for end‑to‑end testing. A single Patrol e2e test typically takes around four minutes to run, and executing the full suite would significantly slow down CI feedback cycles. Instead, e2e tests are run manually or in dedicated workflows where their longer execution time is acceptable. Video recording for the corresponding user stories are presented below:
+The project uses the Patrol framework for end‑to‑end testing. It was chosen because Patrol can interact with both Flutter widgets and native UI elements, such as permission dialogs, system pop‑ups, and platform‑specific screens. It lets us test the app the same way a real user interacts with it. All Patrol tests are stored in the folder concordia_campus_guide/patrol_test. A single Patrol e2e test typically takes around four minutes to run, and executing the full suite would significantly slow down CI feedback cycles. Instead, e2e tests are run manually or in dedicated workflows where their longer execution time is acceptable. GIFs for the corresponding user stories are presented below:
 
 ## [US 1.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/8) [US 1.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/9) [US 1.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/10)
 
-[video]
+[gif]
+
+## [US 1.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/8)
+
+[gif]
+
+## [US 1.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/11)
+
+[gif]
+
+## [US 1.5](https://github.com/C0dingViking/soen390-mini-capstone/issues/12)
+
+[gif]
+
+## [US 2.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/14) [US 2.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/17) 
+
+[gif]
+
+## [US 2.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/15) [US 2.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/16)
+
+[gif]
+
+## [US 2.7](https://github.com/C0dingViking/soen390-mini-capstone/issues/107)
+
+[gif]
+
+## [US 2.8](https://github.com/C0dingViking/soen390-mini-capstone/issues/108)
+
+[gif]
+
 
 #### old (to remove later)
 https://github.com/user-attachments/assets/257d160a-9a76-4180-baac-40cbb31e39c2
