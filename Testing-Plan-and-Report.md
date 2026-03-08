@@ -16,6 +16,15 @@ A snippet can be found below.
   <img width="85%" height="auto" alt="Sprint 3 test report" src="https://github.com/user-attachments/assets/da8a60c2-6e05-4edd-b8f4-f62326f6f070" />
 </p>
 
+### Sprint 4
+
+The report for Sprint 3 can currently be found as an artifact at this [link](https://github.com/C0dingViking/soen390-mini-capstone/runs/66214246048#r0).  
+A snippet can be found below.
+
+<p align="center">
+  <img width="85%" height="auto" alt="Sprint 4 test report" src="https://github.com/user-attachments/assets/a1626ef1-4561-4c55-8528-5715f968674a" />
+</p>
+
 ## Tools
 
 We are using the following tools for unit testing in our Flutter project:
