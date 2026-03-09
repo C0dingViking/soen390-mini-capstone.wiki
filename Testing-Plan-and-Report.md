@@ -101,7 +101,7 @@ The project uses the Patrol framework for end‑to‑end testing. It was chosen 
 
 ## [US 2.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/14) [US 2.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/17) 
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_21_24.gift)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_21_24.gif)
 
 ## [US 2.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/15) [US 2.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/16)
 
