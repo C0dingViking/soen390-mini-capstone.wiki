@@ -136,13 +136,21 @@
 
 **Attendees**: Everyone but Matthew
 
-- Played planning poker to determine the story points for User Stories x.y to x.y 
+- Played planning poker to determine the story points for required User Stories
   - Determined the priority for those user stories at the same time
 
 - Clarified the remaining work for Sprint 3
 
-- Questions to be asked:
-  - TBD
+# March 2nd, 2026
+
+**Meeting Type:** Sprint 5 Planning
+
+**Attendees**: Everyone
+
+- Played planning poker to determine the story points for User Stories
+  - Determined the priority for those user stories at the same time
+
+- Clarified the remaining work for Sprint 4
 
 - Next meetings:
-  - TBD
+  - Monday, March 5th @ c5pm $\Rightarrow$ weekly team meeting + meeting w/ PO
