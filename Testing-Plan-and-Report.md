@@ -89,35 +89,35 @@ The project uses the Patrol framework for end‑to‑end testing. It was chosen 
 
 ## [US 1.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/8) [US 1.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/9) [US 1.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/10)
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_11_12_13_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_11_12_13.gif)
 
 ## [US 1.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/11)
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_14_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_14.gif)
 
 ## [US 1.5](https://github.com/C0dingViking/soen390-mini-capstone/issues/12)
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_15_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_15.gif)
 
 ## [US 2.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/14) [US 2.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/17) 
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_21_24_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_21_24.gift)
 
 ## [US 2.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/15) [US 2.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/16)
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_22_23_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_22_23.gif)
 
 ## [US 2.5](https://github.com/C0dingViking/soen390-mini-capstone/issues/18) [US 2.7](https://github.com/C0dingViking/soen390-mini-capstone/issues/107) 
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_25_27_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_25_27.gif)
 
 ## [US 2.6](https://github.com/C0dingViking/soen390-mini-capstone/issues/19)
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_26_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_26.gif)
 
 ## [US 2.8](https://github.com/C0dingViking/soen390-mini-capstone/issues/108)
 
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/patrol_28_test.dart)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_28.gif)
 
 # Usability Testing
 
