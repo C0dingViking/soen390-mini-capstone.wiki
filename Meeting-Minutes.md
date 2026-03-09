@@ -153,4 +153,4 @@
 - Clarified the remaining work for Sprint 4
 
 - Next meetings:
-  - Monday, March 5th @ c5pm $\Rightarrow$ weekly team meeting + meeting w/ PO
+  - Monday, March 9th @ c5pm $\Rightarrow$ weekly team meeting + meeting w/ PO
