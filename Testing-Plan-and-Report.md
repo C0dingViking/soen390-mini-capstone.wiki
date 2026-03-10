@@ -218,6 +218,9 @@ The overall group’s characteristics are as follows:
 |8|Select Indoor Destination|Navigate to the indoor maps for the Hall building, go to the 9th floor and select room H964 as a destination|6|110s|Hard|Ensure user acknowledges the change in destination.|
 ||||||||
 
+> [!NOTE]
+> No tasks include calendar integration due to the complexity of ensuring only Concordia users would have access to them and by the fact that a specific Google Chrome extension is needed for the functionality to work.
+
 ## Test Results
 
 ### Pilot Session
