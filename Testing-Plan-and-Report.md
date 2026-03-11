@@ -209,13 +209,14 @@ The overall group’s characteristics are as follows:
 |Test Number|Test Title|Test Description|Expected Nb. Steps|Max Time Expected|Expected Difficulty|Notes|
 |:--|:-:|:-:|:--|:--|:--|:--|
 |1|Login|Open the app and log in using a valid Google account.|5|45s|Easy|User must have a Google account.|
-|2|Walking Route to JMSB|From current location, find a route to the JMSB building using **walking** mode.|3|45s|Easy|Ensure user can find the route's estimated time.|
-|3|Hall Building Opening Hours|Navigate to the Hall building’s info page and find tomorrow’s opening hours.|3|60s|Hard||
-|4|Biking Route to Webster Library|From current location, find a route to the Webster Library using **biking** mode.|3|60s|Medium|Ensure user can find the route's estimated time.|
-|5|Shuttle Route from Hall to Vanier Library|Plan a route from the Hall building (SGW) to Vanier Library (Loyola) using **Concordia shuttle** mode.|4|75s|Medium|Ensure user can find the route's estimated time.|
-|6|Future Public Transit Route to Vanier Extension|Plan a route to the Vanier Extension building from current location using **public transit** arriving at 10:00 AM.|4|90s|Hard|Ensure proposed departure time, estimated travel time, and route details are shown.|
-|7|Access Indoor Maps|Navigate to the indoor maps for the Hall building and go to the 8th floor|5|90s|Hard|Ensure the user can read room numbers.|
-|8|Select Indoor Destination|Navigate to the indoor maps for the Hall building, go to the 9th floor and select room H964 as a destination|6|110s|Hard|Ensure user acknowledges the change in destination.|
+|2|Toggle Between Campuses|Navigate to the Downtown SGW campus, then toggle to the Loyola campus. Lastly, toggle back to your own location|3|45s|Easy|Ask if user thins buttons are clear|
+|3|Walking Route to JMSB|From current location, find a route to the JMSB building using **walking** mode.|3|45s|Easy|Ensure user can find the route's estimated time.|
+|4|Hall Building Opening Hours|Navigate to the Hall building’s info page and find tomorrow’s opening hours.|3|60s|Hard||
+|5|Biking Route to Webster Library|From current location, find a route to the Webster Library using **biking** mode.|3|60s|Medium|Ensure user can find the route's estimated time.|
+|6|Shuttle Route from Hall to Vanier Library|Plan a route from the Hall building (SGW) to Vanier Library (Loyola) using **Concordia shuttle** mode.|4|75s|Medium|Ensure user can find the route's estimated time.|
+|7|Future Public Transit Route to Vanier Extension|Plan a route to the Vanier Extension building from current location using **public transit** arriving at 10:00 AM.|4|90s|Hard|Ensure proposed departure time, estimated travel time, and route details are shown.|
+|8|Access Indoor Maps|Navigate to the indoor maps for the Hall building and go to the 8th floor|5|90s|Hard|Ensure the user can read room numbers.|
+|9|Select Indoor Destination|Navigate to the indoor maps for the Hall building, go to the 9th floor and select room H964 as a destination|6|110s|Hard|Ensure user acknowledges the change in destination.|
 ||||||||
 
 > [!NOTE]
