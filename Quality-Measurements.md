@@ -32,7 +32,7 @@
 ## PRs/Commits Addressing SonarQube Issues
 - [Commit 31f2311](https://github.com/C0dingViking/soen390-mini-capstone/commit/31f23118166493bed42ce097f9c24b7e31a0af3c) addressed a maintainability issue detected by SonarQube
 - [Commit 275e129](https://github.com/C0dingViking/soen390-mini-capstone/commit/275e12904a5395e9fe25b5cd14b5deb8318f5865) addressed maintainability issues detected by SonarQube
-- [Commit f0d02ba] reduced the CC of `_determineRoomNumberFromBuildingId()` to fit within standards accepted by SonarQube
+- [Commit f0d02ba](https://github.com/C0dingViking/soen390-mini-capstone/commit/f0d02ba6899d88a1cbe1a636ad5fe21f5769601d) reduced the CC of `_determineRoomNumberFromBuildingId()` to fit within standards accepted by SonarQube
 - [Commit 3a78ab4](https://github.com/C0dingViking/soen390-mini-capstone/commit/3a78ab464c9e4d2ebfa770305b130b2b81914f9f) addressed maintainability issues detected by SonarQube
 - [Commit 515bbf1](https://github.com/C0dingViking/soen390-mini-capstone/commit/515bbf134b6e30b65a6c61e0b910d2f6d4bba666) reduced the CC of `xml_point_parse.dart`  to fit within standards accepted by SonarQube
 - [Commit c4a661f](https://github.com/C0dingViking/soen390-mini-capstone/commit/c4a661fe57dc8465f7f583df62d05192400116d2) addressed a maintainability issue detected by SonarQube
