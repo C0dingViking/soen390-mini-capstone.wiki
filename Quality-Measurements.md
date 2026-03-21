@@ -17,7 +17,7 @@
 - [PR #97](https://github.com/C0dingViking/soen390-mini-capstone/pull/97) addressed the issues detected by SonarQube during Sprint 2
 - [Commit 2d3492c](https://github.com/C0dingViking/soen390-mini-capstone/commit/2d3492cd739c87705c60d4cad0b4082204bbcbfd) reduced CC of `fetchRoute()` to fit within standards accepted by SonarQube
 - [Commit 012390e](https://github.com/C0dingViking/soen390-mini-capstone/commit/012390e926c8256aa21bb2c09bc0cbf6470e61c5) reduced the CC of the search bar's build function to fit within standards accepted by SonarQube
-- [Commit 85a2dbd] (https://github.com/C0dingViking/soen390-mini-capstone/commit/85a2dbdaa11d0aaf1bff5b125d0217e61fa2f5fc) addressed maintainability issues detected by SonarQube
+- [Commit 85a2dbd](https://github.com/C0dingViking/soen390-mini-capstone/commit/85a2dbdaa11d0aaf1bff5b125d0217e61fa2f5fc) addressed maintainability issues detected by SonarQube
 - [Commit 0affacd](https://github.com/C0dingViking/soen390-mini-capstone/commit/0affacd8f47dff7e5032699aabe00044cfacfef8) addressed maintainability issues detected by SonarQube
 - [Commit 5e4fd83](https://github.com/C0dingViking/soen390-mini-capstone/commit/5e4fd8319612734d0f97cebcc10973f8a8e0f4fd) addressed maintainability issues detected by SonarQube
 - [Commit 1f2068c](https://github.com/C0dingViking/soen390-mini-capstone/commit/1f2068c50679c0cfbdbe64ea1a5c1ed740695b48) addressed maintainability issues detected by SonarQube
