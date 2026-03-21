@@ -54,9 +54,7 @@ No refactoring completed during Sprint 1.
 |Extract Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/d6ec9d4e69650820c8193c8a7226153f3cdc1301#diff-dd2b342ee6b3b5cb548ffd3383680672e5a82263445cfeeddc67da0f38dcfd11R81-R90 |
 |Extract Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/a8eb96036f5ac8febfafeb981372af0322c2c47c#diff-abde64a276e89f00c9dccb9365fb45f36287628ff5b35c2d9418848a9cbc9a20R32-R37 |
 |Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/ba853c98da82e6f77805f9bcafd242238cf7d694#diff-620918e639c1682801052d5d26635ced7ed34707c6f88e343ef264e700727e8fL41 |
-
-
-
+|Extract Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/3a78ab464c9e4d2ebfa770305b130b2b81914f9f#diff-d73f5ba65077a3e81fabed4f6b6627254da8f6fefe96b3f7a2ccd52c4d61d4deR6-R7 |
 # Sprint 5
 
 
