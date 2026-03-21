@@ -3,17 +3,39 @@
 <img width="85%" height="auto" alt="Sprint 2 Overall Sonar Summary" src="https://github.com/user-attachments/assets/f248013e-8f4e-49ac-8fed-d488f10d0955" />
 </p>
 
+## PRs/Commits Addressing SonarQube Issues
+- [Commit 1055d1b](https://github.com/C0dingViking/soen390-mini-capstone/commit/1055d1b56e2afb761b5dfbdafcd243ce244ef9f7) reduced the cognitive complexity of `initializeBuildingsData()` to fit within standards accepted by SonarQube
+- [Commit fed6fbf](https://github.com/C0dingViking/soen390-mini-capstone/commit/fed6fbf341fb0c82d13be534a8b61c568e541957) fixed general issues detected by SonarQube
+
 # Sprint 3
 
 <p align="center">
-  <img width="85%" height="auto alt="Sprint 3 Overall Sonar Summary" src="https://github.com/user-attachments/assets/bd9192af-b4c9-4de9-825e-5b9e0ba26836" />
+  <img width="85%" height="auto" alt="Sprint 3 Overall Sonar Summary" src="https://github.com/user-attachments/assets/bd9192af-b4c9-4de9-825e-5b9e0ba26836" />
 </p>
+
+## PRs/Commits Addressing SonarQube Issues
+- [PR #97](https://github.com/C0dingViking/soen390-mini-capstone/pull/97) addressed the issues detected by SonarQube during Sprint 2
+- [Commit 2d3492c](https://github.com/C0dingViking/soen390-mini-capstone/commit/2d3492cd739c87705c60d4cad0b4082204bbcbfd) reduced CC of `fetchRoute()` to fit within standards accepted by SonarQube
+- [Commit 012390e](https://github.com/C0dingViking/soen390-mini-capstone/commit/012390e926c8256aa21bb2c09bc0cbf6470e61c5) reduced the CC of the search bar's build function to fit within standards accepted by SonarQube
+- [Commit 85a2dbd] (https://github.com/C0dingViking/soen390-mini-capstone/commit/85a2dbdaa11d0aaf1bff5b125d0217e61fa2f5fc) addressed maintainability issues detected by SonarQube
+- [Commit 0affacd](https://github.com/C0dingViking/soen390-mini-capstone/commit/0affacd8f47dff7e5032699aabe00044cfacfef8) addressed maintainability issues detected by SonarQube
+- [Commit 5e4fd83](https://github.com/C0dingViking/soen390-mini-capstone/commit/5e4fd8319612734d0f97cebcc10973f8a8e0f4fd) addressed maintainability issues detected by SonarQube
+- [Commit 1f2068c](https://github.com/C0dingViking/soen390-mini-capstone/commit/1f2068c50679c0cfbdbe64ea1a5c1ed740695b48) addressed maintainability issues detected by SonarQube
+- [Commit 77ee050](https://github.com/C0dingViking/soen390-mini-capstone/commit/77ee050b7914a5020f22667400be8d9e5698f09e) addressed maintainability issues detected by SonarQube
 
 # Sprint 4
 
 <p align="center">
 <img width="85%" height="auto" alt="Sprint 4 Overall Sonar Summary" src="https://github.com/user-attachments/assets/003a90f8-51be-40eb-8ab6-b29bfdb8637b" />
 </p>
+
+## PRs/Commits Addressing SonarQube Issues
+- [Commit 31f2311](https://github.com/C0dingViking/soen390-mini-capstone/commit/31f23118166493bed42ce097f9c24b7e31a0af3c) addressed a maintainability issue detected by SonarQube
+- [Commit 275e129](https://github.com/C0dingViking/soen390-mini-capstone/commit/275e12904a5395e9fe25b5cd14b5deb8318f5865) addressed maintainability issues detected by SonarQube
+- [Commit f0d02ba] reduced the CC of `_determineRoomNumberFromBuildingId()` to fit within standards accepted by SonarQube
+- [Commit 3a78ab4](https://github.com/C0dingViking/soen390-mini-capstone/commit/3a78ab464c9e4d2ebfa770305b130b2b81914f9f) addressed maintainability issues detected by SonarQube
+- [Commit 515bbf1](https://github.com/C0dingViking/soen390-mini-capstone/commit/515bbf134b6e30b65a6c61e0b910d2f6d4bba666) reduced the CC of `xml_point_parse.dart`  to fit within standards accepted by SonarQube
+- [Commit c4a661f](https://github.com/C0dingViking/soen390-mini-capstone/commit/c4a661fe57dc8465f7f583df62d05192400116d2) addressed a maintainability issue detected by SonarQube
 
 # Sprint 5
 
