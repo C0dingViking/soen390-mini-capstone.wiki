@@ -80,6 +80,7 @@ This strategy ensures that the core logic and data handling in the project are t
 <p align="center">
   <img width="85%" height="auto" alt="Sprint 4 Code Coverage" src="https://github.com/user-attachments/assets/52d59622-4907-41d1-bd6a-f4f844246a72" />
 </p>
+
 # Acceptance Testing
 
 |Sprint|Link to Acceptance Test Issues|
