@@ -217,7 +217,7 @@ The overall group’s characteristics are as follows:
 |7|Future Public Transit Route to Vanier Extension|Plan a route to the Vanier Extension building from current location using **public transit** arriving at 10:00 AM.|4|90s|Hard|Ensure proposed departure time, estimated travel time, and route details are shown.|
 |8|Access Indoor Maps|Navigate to the indoor maps for the Hall building and go to the 8th floor|5|90s|Hard|Ensure the user can read room numbers.|
 |9|Select Indoor Destination|Navigate to the indoor maps for the Hall building, go to the 9th floor and select room H964 as a destination|6|110s|Hard|Ensure user acknowledges the change in destination.|
-||||||||
+
 
 > [!NOTE]
 > No tasks include calendar integration due to the complexity of ensuring only Concordia users would have access to them and by the fact that a specific Google Chrome extension is needed for the functionality to work.
@@ -241,4 +241,37 @@ The full report for the pilot session can be read on the [Pilot Usability Test R
 	- Adding padding to the bottom of the screen to account for the nav bar
 	- Making the nav bar visible only when swiping up from the bottom of the screen
 
-## Analysis and Actions
+### Full-Scale Report
+The full report for the pilot session can be read on the [Full Scale Usability Testing Report]() page of this wiki.
+
+#### Key Takeaways
+1. Indoor map access is unclear.  
+	- Users experienced slight difficulty understanding the indoor map button.  
+	- The icon is not widely recognized, especially by younger users, while older users recognize it.  
+	- Consider changing the icon, adding an option in the hamburger menu, or using a text label instead of an icon.  
+2. Android navigation bar obstructs important UI elements.  
+	- It hides the waiting time for the Concordia shuttle and covers the current location and campus toggle buttons.  
+	- Although still usable, this reduces visibility and may lead to misinterpretation of information.  
+	- Layout adjustments or padding should be added to prevent overlap.
+3. Metro line colors cause confusion.  
+	- The green line is displayed as blue, which can be mistaken for the actual blue metro line.  
+	- Correct line colors should be used to improve clarity and reduce errors in navigation.
+4. Clearing start or destination is unclear.  
+	- Using the 'x' to clear a location clears both start and destination, which can confuse users.  
+	- Consider separating these controls to allow clearing individually.
+5. Campus toggle affordance is insufficient.  
+	- The toggle button is not clearly perceived as switchable.  
+	- Non-Concordia users struggled to distinguish SGW from LOY and relied on the bottom-left indicator.  
+	- Making the toggle more like a switch or adding explicit labels could increase perceived affordance.
+6. Search results for certain buildings are incomplete.  
+	- Searching for *JSMB* does not always display the custom building card.  
+	- This reduces discoverability of supported buildings and hinders task completion.  
+	- Improving search relevance and ensuring custom cards appear would help.
+7. Map markers suggest functionality that is not available.  
+	- Users expect clicking markers to open the building information page, but it currently does not.  
+	- This mismatch reduces perceived interactivity.  
+	- Linking markers to the information page would align with user expectations.
+
+## Actions
+Made [EPIC-6](https://github.com/C0dingViking/soen390-mini-capstone/issues/125) to address the usability issues detected during the usability tests.
+The user stories of the EPIC were completed during Sprint 6.
