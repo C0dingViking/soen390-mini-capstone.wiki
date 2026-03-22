@@ -242,7 +242,7 @@ The full report for the pilot session can be read on the [Pilot Usability Test R
 	- Making the nav bar visible only when swiping up from the bottom of the screen
 
 ### Full-Scale Report
-The full report for the pilot session can be read on the [Full Scale Usability Testing Report]() page of this wiki.
+The full report for the pilot session can be read on the [Full Scale Usability Testing Report](https://github.com/C0dingViking/soen390-mini-capstone/wiki/Full-Scale-Usability-Testing-Report) page of this wiki.
 
 #### Key Takeaways
 1. Indoor map access is unclear.  
