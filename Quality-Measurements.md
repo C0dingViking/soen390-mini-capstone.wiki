@@ -39,5 +39,7 @@
 
 # Sprint 5
 
+## PRs/Commits Addressing SonarQube Issues
+- [Commit 349a4ee](https://github.com/C0dingViking/soen390-mini-capstone/commit/349a4ee3f993b8be3e66cdd5bccbc5e4bbb2eec6) added `const` to address a maintainability issue detected by SonarQube
 
 # Sprint 6
