@@ -242,8 +242,42 @@ The entire team shares responsibility for implementing these improvements. Howev
 
 ## Sprint Retrospective
 
-## Burndown Chart
+This sprint focused on providing the core of the indoor navigation feature for both typical and accessibility reduced users. Further, the POI features were also completed during this sprint.
 
+|User Story ID|Planned USP|Status|Notes|
+|:------|:----:|:------:|:--------------|
+|US-4.2|8||This task took longer than planned due to time management issues with midterms|
+|US-4.3|5|||
+|US-5.1|3|Completed||
+|US-5.2|2|Completed||
+|Total|18|||
+
+**Sprint 5 Velocity:** ( of  story points were completed)
+
+### Keep Doing
+- **Regular team meetings and open communication**  
+  Weekly meetings and additional check-ins when needed helped keep the team aligned.
+- **Starting work as soon as possible**  
+  Starting to work on User Stories as soon as possible increased our velocity.
+- **Assigning dev stories before the sprint starts**  
+  Assigning dev stories before the sprint starts helps ensure these tasks are not ignored.
+
+### Do More Of
+- **Clarifying daily check-ups when no progress is reported** 
+  When a team member has nothing to report during a daily check-up, they should explaining why and provide a time frame for expected progress.
+  This would help keep everyone aligned and prevents work from stalling.
+- **Following up on blocked tasks**
+  Team members should contact the assignee of a blocking task once its deadline is approaching to keep work moving.
+  This will help ensure features are delivered on time.
+
+### Action Items for Sprint 5
+- Require team members with no progress during daily check-ups to explain why and set a target timeframe for completing the work.  
+- Proactively follow up on blocked tasks by contacting the assignee of the blocking task before or once its deadline is reached.
+
+**Responsibility:**  
+The entire team shares responsibility for implementing these improvements. 
+
+## Burndown Chart
 
 # Sprint 6 Summary
 
