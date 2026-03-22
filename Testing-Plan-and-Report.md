@@ -125,6 +125,20 @@ The project uses the Patrol framework for end‑to‑end testing. It was chosen 
 
 [[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_28.gif)
 
+## [US 3.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/26)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.1%20E2E%20Recording.gif)
+
+## [US 3.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/27)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.2%20E2E%20Recording.gif)
+
+## [US 3.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/28)
+Precondition:
+User must have signed into google account once before in the app as to accept permissions to access their google calendar details.
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.3%20E2E%20Recording.gif)
+
+## [US 3.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/29)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.4%20E2E%20Recording.gif)
+
 # Usability Testing
 
 ## Metrics
