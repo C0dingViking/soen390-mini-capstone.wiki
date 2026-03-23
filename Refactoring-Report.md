@@ -55,7 +55,45 @@ No refactoring completed during Sprint 1.
 |Extract Variable(s)|https://github.com/C0dingViking/soen390-mini-capstone/commit/a8eb96036f5ac8febfafeb981372af0322c2c47c#diff-abde64a276e89f00c9dccb9365fb45f36287628ff5b35c2d9418848a9cbc9a20R32-R37 |
 |Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/ba853c98da82e6f77805f9bcafd242238cf7d694#diff-620918e639c1682801052d5d26635ced7ed34707c6f88e343ef264e700727e8fL41 |
 |Extract Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/3a78ab464c9e4d2ebfa770305b130b2b81914f9f#diff-d73f5ba65077a3e81fabed4f6b6627254da8f6fefe96b3f7a2ccd52c4d61d4deR6-R7 |
-# Sprint 5
 
+# Sprint 5
+|Refactoring Type|Commit|
+|:--|:--|
+|Remove Code Bloaters|https://github.com/C0dingViking/soen390-mini-capstone/commit/0c59ef8c5a6b2e801ecc927d66303138b0782064 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/470ac999aeb94d0665f8970f105a035b29096228#diff-d73f5ba65077a3e81fabed4f6b6627254da8f6fefe96b3f7a2ccd52c4d61d4deL293-L300 |
+|Remove Code Bloaters|https://github.com/C0dingViking/soen390-mini-capstone/commit/9c0159f296a1e62f359626dce76ee54fcd38463e#diff-a4c283085c4f80d78adc903fc46676ae9dc26cf6f442caf25c4a2b9e4190dd5dL176-R225 |
+|Remove Code Bloater| https://github.com/C0dingViking/soen390-mini-capstone/commit/1dbb96c92590021edf68d9e0e92f93bee0e6630b#diff-f153045f65400fff2163396aea99b4c693824165ec539444573ae867ef256ed2L376-L377 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/1dbb96c92590021edf68d9e0e92f93bee0e6630b |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/0b6f6f9fe0e92becf9bf6bc086b0fa6fe510276f#diff-d73f5ba65077a3e81fabed4f6b6627254da8f6fefe96b3f7a2ccd52c4d61d4deL169 |
+|Rename Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/273e1b2a454d4f4b680cd4123f07895a1254d832#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL68-R68 |
+|Rename Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/7832bb244bd0ec19892b09849d4c9be005ba6624#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL114-R114 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/4a66a9fecc815531504fde7e9f1b1f390a9022c2#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL149 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/ef6d67be5d127c267d730a1d211e3afb1a8a62b0#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL210-L211 |
+|Rename Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/bee7dcdcbbb04f1e5b6819d21caa909257b0db63#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL376-R377 |
+|Rename Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/5df1745bae5fb28db7456181b38f3b58a67998e1#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL382-R382 |
+|Rename Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/422d33c9006806f5912b210a7f472fe5596ded18#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL405-R405 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/e7fd20fbd9786c75734eb205bf7da42d243a0a8a |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/a78cbedc205024a86e884525abb9cec3f8695738 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/566964153c872ddc3bd889c5516f613efc31bb44 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/ffddb7dd8ac73d267be7a3c9ec8fd1153217392d |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/e1e93a8d39cc61b30287ea2c4cee9cd7af13a3a4 |
+|Rename Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/dba7bb712b296e321980e0e940d7f9efb120aff0#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL500-R500 |
+|Rename Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/e50ab0a548e3a533cf8a287a61977c4f2749aa35#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL489-R489 |
+|Rename Variables|https://github.com/C0dingViking/soen390-mini-capstone/commit/0a66a9f5532018104d6a9ef27d9555d0b4b8be1f#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL506-R508 |
+|Rename Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/3f88e25758cae679180336a0a02abe4f70f9967d#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL610-R610 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/3fe5c197a0f975d4b728b2be016a5699dbb524b2 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/d81f4e11e14ee1fb7622f056f8d679e544398737 |
+|Rename Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/b194904869fb997961ef121f290220bff515eea5#diff-a4c283085c4f80d78adc903fc46676ae9dc26cf6f442caf25c4a2b9e4190dd5dL365-R365 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/3bac798df10d4b2e4605ae4ca02dd3fe3c6ccc80 |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/64a3232da22ddab292173f2b8fdce31e3cd8d57a |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/e6e9a176fcf82c77e80e0b97501b4b42d99b7787#diff-d73f5ba65077a3e81fabed4f6b6627254da8f6fefe96b3f7a2ccd52c4d61d4deR290-R303 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/24a6a16942c6b3ad2517f6487ff3152450c46dae#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR373-R410 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/ed58002e9d65eb913f2b4aae72152f615c3978a0#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR309-R388 |
+|Extract Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/6e1b188d30c780adaf95c429301a26616db4cf25#diff-baddc9cc79cc376791dee5c4c8c12f5fb70ea0e42871c799c39000d379475c1eL26-R34 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/32cf033675416d5b9eebebeacab4b7b4ccc00c03 |
+|Extract Functions|https://github.com/C0dingViking/soen390-mini-capstone/commit/26133c032b22faf6a4a3e4f0aa8eb350f73b457f |
+|Remove Code Bloater|https://github.com/C0dingViking/soen390-mini-capstone/commit/324fc20a42a5ceea4c1344129c4497cb01956ef7#diff-21ae3cbc055adb06516fb3ca2194856316d8836ea2f181d060c52d5465e66d62L157 |
+|Introduce Parameter Object|https://github.com/C0dingViking/soen390-mini-capstone/commit/3d55ccf87e9996c40afb5e68c84337c1e4a39869 |
+|Extract Functions|https://github.com/C0dingViking/soen390-mini-capstone/commit/57f7b556b79e4c9b2ccc08b7bfc5dea81060a368 |
 
 # Sprint 6
