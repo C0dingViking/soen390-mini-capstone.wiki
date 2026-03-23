@@ -39,6 +39,10 @@
 
 # Sprint 5
 
+<p align="center">
+<img width="85%" height="auto" alt="Sprint 5 Overall Sonar Summary" src="https://github.com/user-attachments/assets/a8219a6e-f65d-4781-a140-991c9d8f8aae" />
+</p>
+
 ## PRs/Commits Addressing SonarQube Issues
 - [Commit 349a4ee](https://github.com/C0dingViking/soen390-mini-capstone/commit/349a4ee3f993b8be3e66cdd5bccbc5e4bbb2eec6) added `const` to address a maintainability issue detected by SonarQube
 - [Commit 57f7b55](https://github.com/C0dingViking/soen390-mini-capstone/commit/57f7b556b79e4c9b2ccc08b7bfc5dea81060a368) addressed the CC of newly introduced function to fall within ranges accepted by SonarQube
