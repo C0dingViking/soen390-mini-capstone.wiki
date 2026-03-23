@@ -263,10 +263,10 @@ This sprint focused on providing the core of the indoor navigation feature for b
   Assigning dev stories before the sprint starts helps ensure these tasks are not ignored.
 
 ### Do More Of
-- **Clarifying daily check-ups when no progress is reported** 
+- **Clarifying daily check-ups when no progress is reported**  
   When a team member has nothing to report during a daily check-up, they should explaining why and provide a time frame for expected progress.
   This would help keep everyone aligned and prevents work from stalling.
-- **Following up on blocked tasks**
+- **Following up on blocked tasks**  
   Team members should contact the assignee of a blocking task once its deadline is approaching to keep work moving.
   This will help ensure features are delivered on time.
 - **Deferring non-critical functionality**  
@@ -274,7 +274,7 @@ This sprint focused on providing the core of the indoor navigation feature for b
   This approach allows for higher-quality implementation later while ensuring core functionality is delivered on time, even if only partially.
 
 ### Stop Doing
-- **Applying suggestions remotely**
+- **Applying suggestions remotely**  
   Developers should not accept suggestion/commit suggestion provided during PRs remotely on GitHub since there is no guarantee that they are safe and complete.
 
 ### Action Items for Sprint 5
@@ -286,6 +286,10 @@ This sprint focused on providing the core of the indoor navigation feature for b
 The entire team shares responsibility for implementing these improvements. 
 
 ## Burndown Chart
+
+<p align="center">
+  <img width="60%" height="auto" alt="Burndown Chart Sprint5" src="https://github.com/user-attachments/assets/63eed5d0-97ea-4279-afcc-673c0c76db05" />
+</p>
 
 # Sprint 6 Summary
 
