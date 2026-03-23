@@ -31,7 +31,7 @@ The report for Sprint 5 can currently be found as an artifact at this [link](htt
 A snippet can be found below.
 
 <p align="center">
-
+  <img width="85%" height="auto" alt="Sprint 5 test report" src="https://github.com/user-attachments/assets/d910758d-3412-4bc1-87e8-617ad131ece8" />
 </p>
 
 ## Tools
@@ -93,7 +93,7 @@ This strategy ensures that the core logic and data handling in the project are t
 ## Sprint 5 Code Coverage
 
 <p align="center">
-  
+  <img width="85%" height="auto" alt="Sprint 5 Code Coverage" src="https://github.com/user-attachments/assets/8587f642-6e9d-4eae-9676-778fb13a322b" />
 </p>
 
 # Acceptance Testing
@@ -149,7 +149,7 @@ The project uses the Patrol framework for end‑to‑end testing. It was chosen 
 
 ## [US 3.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/28)
 Precondition:
-User must have signed into google account once before in the app as to accept permissions to access their google calendar details.
+User must have signed into google account once before in the app as to accept permissions to access their google calendar details.  
 [[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.3%20E2E%20Recording.gif)
 
 ## [US 3.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/29)
