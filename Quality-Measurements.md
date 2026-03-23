@@ -41,5 +41,8 @@
 
 ## PRs/Commits Addressing SonarQube Issues
 - [Commit 349a4ee](https://github.com/C0dingViking/soen390-mini-capstone/commit/349a4ee3f993b8be3e66cdd5bccbc5e4bbb2eec6) added `const` to address a maintainability issue detected by SonarQube
+- [Commit 57f7b55](https://github.com/C0dingViking/soen390-mini-capstone/commit/57f7b556b79e4c9b2ccc08b7bfc5dea81060a368) addressed the CC of newly introduced function to fall within ranges accepted by SonarQube
+- [PR #151](https://github.com/C0dingViking/soen390-mini-capstone/pull/151) reduced the CC of `createShuttleRoute` and removed unnecessary TODO comment to address SonarQube maintainability issues.
+
 
 # Sprint 6
