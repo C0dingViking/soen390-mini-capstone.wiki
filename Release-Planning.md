@@ -246,13 +246,13 @@ This sprint focused on providing the core of the indoor navigation feature for b
 
 |User Story ID|Planned USP|Status|Notes|
 |:------|:----:|:------:|:--------------|
-|US-4.2|8||This task took longer than planned due to time management issues with midterms|
-|US-4.3|5|||
+|US-4.2|8|Completed|This task took longer than planned due to time management issues with midterms|
+|US-4.3|5|Completed||
 |US-5.1|3|Completed||
 |US-5.2|2|Completed||
-|Total|18|||
+|Total|18|18||
 
-**Sprint 5 Velocity:** ( of  story points were completed)
+**Sprint 5 Velocity: 18** (18 of 18 story points were completed)
 
 ### Keep Doing
 - **Regular team meetings and open communication**  
@@ -269,10 +269,18 @@ This sprint focused on providing the core of the indoor navigation feature for b
 - **Following up on blocked tasks**
   Team members should contact the assignee of a blocking task once its deadline is approaching to keep work moving.
   This will help ensure features are delivered on time.
+- **Deferring non-critical functionality**  
+  Creating development stories for features that were intentionally postponed to unblock other work helps reduce stress and maintain momentum.  
+  This approach allows for higher-quality implementation later while ensuring core functionality is delivered on time, even if only partially.
+
+### Stop Doing
+- **Applying suggestions remotely**
+  Developers should not accept suggestion/commit suggestion provided during PRs remotely on GitHub since there is no guarantee that they are safe and complete.
 
 ### Action Items for Sprint 5
 - Require team members with no progress during daily check-ups to explain why and set a target timeframe for completing the work.  
 - Proactively follow up on blocked tasks by contacting the assignee of the blocking task before or once its deadline is reached.
+- Reviewers should leave reminders and/or warnings when leaving code suggestions during reviews to ensure devs know not to blindly commit suggestions.
 
 **Responsibility:**  
 The entire team shares responsibility for implementing these improvements. 
