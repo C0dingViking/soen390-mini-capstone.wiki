@@ -18,11 +18,20 @@ A snippet can be found below.
 
 ### Sprint 4
 
-The report for Sprint 3 can currently be found as an artifact at this [link](https://github.com/C0dingViking/soen390-mini-capstone/runs/66214246048#r0).  
+The report for Sprint 4 can currently be found as an artifact at this [link](https://github.com/C0dingViking/soen390-mini-capstone/runs/66214246048#r0).  
 A snippet can be found below.
 
 <p align="center">
   <img width="85%" height="auto" alt="Sprint 4 test report" src="https://github.com/user-attachments/assets/a1626ef1-4561-4c55-8528-5715f968674a" />
+</p>
+
+### Sprint 5
+
+The report for Sprint 5 can currently be found as an artifact at this [link](https://github.com/C0dingViking/soen390-mini-capstone/runs/68201670004#r0).  
+A snippet can be found below.
+
+<p align="center">
+
 </p>
 
 ## Tools
@@ -81,6 +90,12 @@ This strategy ensures that the core logic and data handling in the project are t
   <img width="85%" height="auto" alt="Sprint 4 Code Coverage" src="https://github.com/user-attachments/assets/52d59622-4907-41d1-bd6a-f4f844246a72" />
 </p>
 
+## Sprint 5 Code Coverage
+
+<p align="center">
+  
+</p>
+
 # Acceptance Testing
 
 |Sprint|Link to Acceptance Test Issues|
@@ -88,6 +103,7 @@ This strategy ensures that the core logic and data handling in the project are t
 |Sprint 2| [Sprint 2 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3A%22acceptance%20test%22)|
 |Sprint 3| [Sprint 3 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%203%22%20sort%3Acreated-asc)|
 |Sprint 4|[Sprint 4 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%204%22%20sort%3Acreated-asc)|
+|Sprint 5| [Sprint 5 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%205%22%20sort%3Acreated-asc)|
 
 # System/E2E Tests
 
