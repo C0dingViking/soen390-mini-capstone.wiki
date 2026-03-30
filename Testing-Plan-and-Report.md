@@ -156,10 +156,10 @@ User must have signed into google account once before in the app as to accept pe
 [[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.4%20E2E%20Recording.gif)
 
 ## [US 5.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/39)
-[[gif]]()
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-6/concordia_campus_guide/patrol_test/GIFs/E2E_51.gif)
 
 ## [US 5.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/40)
-[[gif]]()
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-6/concordia_campus_guide/patrol_test/GIFs/E2E_52.gif)
 
 # Usability Testing
 
