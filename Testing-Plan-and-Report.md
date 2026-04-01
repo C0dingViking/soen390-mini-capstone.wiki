@@ -155,6 +155,15 @@ User must have signed into google account once before in the app as to accept pe
 ## [US 3.4](https://github.com/C0dingViking/soen390-mini-capstone/issues/29)
 [[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-5/concordia_campus_guide/patrol_test/GIFs/US3.4%20E2E%20Recording.gif)
 
+## [US 4.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/32) & [US 4.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/33)
+
+## [US 4.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/34)
+
+## [US 4.6](https://github.com/C0dingViking/soen390-mini-capstone/issues/41)
+No E2E test can be created for this user story due to limitations with Patrol. The icons for the indoor point of interests are integrated into the SVGs for the maps, hence Patrol cannot detect them and ensure that they are present.
+
+## [US 4.7](https://github.com/C0dingViking/soen390-mini-capstone/issues/42)
+
 ## [US 5.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/39)
 [[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-6/concordia_campus_guide/patrol_test/GIFs/E2E_51.gif)
 
