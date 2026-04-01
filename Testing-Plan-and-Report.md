@@ -302,18 +302,15 @@ The full report for the pilot session can be read on the [Full Scale Usability T
 3. Metro line colors cause confusion.  
 	- The green line is displayed as blue, which can be mistaken for the actual blue metro line.  
 	- Correct line colors should be used to improve clarity and reduce errors in navigation.
-4. Clearing start or destination is unclear.  
-	- Using the 'x' to clear a location clears both start and destination, which can confuse users.  
-	- Consider separating these controls to allow clearing individually.
-5. Campus toggle affordance is insufficient.  
+4. Campus toggle affordance is insufficient.  
 	- The toggle button is not clearly perceived as switchable.  
 	- Non-Concordia users struggled to distinguish SGW from LOY and relied on the bottom-left indicator.  
 	- Making the toggle more like a switch or adding explicit labels could increase perceived affordance.
-6. Search results for certain buildings are incomplete.  
+5. Search results for certain buildings are incomplete.  
 	- Searching for *JSMB* does not always display the custom building card.  
 	- This reduces discoverability of supported buildings and hinders task completion.  
 	- Improving search relevance and ensuring custom cards appear would help.
-7. Map markers suggest functionality that is not available.  
+6. Map markers suggest functionality that is not available.  
 	- Users expect clicking markers to open the building information page, but it currently does not.  
 	- This mismatch reduces perceived interactivity.  
 	- Linking markers to the information page would align with user expectations.
@@ -321,3 +318,8 @@ The full report for the pilot session can be read on the [Full Scale Usability T
 ## Actions
 Made [EPIC-6](https://github.com/C0dingViking/soen390-mini-capstone/issues/125) to address the usability issues detected during the usability tests.
 The user stories of the EPIC were completed during Sprint 6.
+
+#### Decisions
+Some usability issues detected during the usability tests were not addressed since they would either provide a limited increase to usability or were detected by only a single user.  
+As an example, some users mentioned that having the route segments for buses and metros could use the same colors as the STM lines (e.g. green for the green line). 
+This would increase learnability since our application would be similar to current applications like Google Maps. However, more impactful usability issues were prioritized since other users also mentioned that they liked the current colors used for the route segments.
