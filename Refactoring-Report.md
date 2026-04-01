@@ -97,3 +97,14 @@ No refactoring completed during Sprint 1.
 |Extract Functions|https://github.com/C0dingViking/soen390-mini-capstone/commit/57f7b556b79e4c9b2ccc08b7bfc5dea81060a368 |
 
 # Sprint 6
+|Refactoring Type|Commit|
+|:--|:--|
+|Extract Functions|https://github.com/C0dingViking/soen390-mini-capstone/commit/d1d8896204124997546929613ee45985c2fa650b |
+|Extract Functions|https://github.com/C0dingViking/soen390-mini-capstone/commit/ff2d78f6dca3f39529829ad9c3354edf3ddbaf99 |
+|Replace Parameter with Query| https://github.com/C0dingViking/soen390-mini-capstone/commit/b7eab3836ea6fce7cf36af81a822789814f0aae1#diff-ee508b6f4e9ae88b9d36eeffa29ef5c9a56839603c3ce5f2a245528f40f96c64R483-R486 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/7fdc8544be8917c3adc4496b6fd701dfab6f4375#diff-f153045f65400fff2163396aea99b4c693824165ec539444573ae867ef256ed2R660 |
+|Introduce Parameter Objects|https://github.com/C0dingViking/soen390-mini-capstone/commit/1ee1a41889cd3d69839854a749a7df8ce60ae9b8#diff-f153045f65400fff2163396aea99b4c693824165ec539444573ae867ef256ed2R633-R635 |
+|Extract Functions|https://github.com/C0dingViking/soen390-mini-capstone/commit/422afe2f0545e91dfeecb6b55beb31a72fcfddc8 |
+|Extract Class|https://github.com/C0dingViking/soen390-mini-capstone/commit/2e51b24b0e0533fc0ec3bd963dc054fcd162f809#diff-048368185118a180aa11b291bcf5fd35e0540ccdf16740530313c49097f0945eR7 |
+|Extract Class|https://github.com/C0dingViking/soen390-mini-capstone/commit/6423f9c329f06a3389580cf63018acde7812b450#diff-4d20f77186efd2d202f40e8fc745361b73f22546c0e2e7d52b1ad2ea1b5ab05bR5 |
+|Extract Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/8725fbb36cac7a4ac2f46dfdf9e5a1ec2603ccaa#diff-048368185118a180aa11b291bcf5fd35e0540ccdf16740530313c49097f0945eR8-L16 |
