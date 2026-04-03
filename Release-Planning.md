@@ -297,3 +297,7 @@ The entire team shares responsibility for implementing these improvements.
 
 ## Burndown Chart
 
+<p align="center">
+  <img width="60%" height="auto" alt="Burndown Chart Sprint6" src="https://github.com/user-attachments/assets/d89ccdd2-6a38-4d10-8464-54a2823e9379" />
+</p>
+
