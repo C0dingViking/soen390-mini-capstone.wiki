@@ -50,6 +50,8 @@
 
 
 # Sprint 6
+
+## PRs/Commits Addressing SonarQube Issues
 - [Commit d1d8896](https://github.com/C0dingViking/soen390-mini-capstone/commit/d1d8896204124997546929613ee45985c2fa650b) reduced the CC of `_buildingSuggestions()` to fall within the range accepted by SonarQube
 - [Commit ff2d78f](https://github.com/C0dingViking/soen390-mini-capstone/commit/ff2d78f6dca3f39529829ad9c3354edf3ddbaf99) reduced the CC of `_queryableLocationsForBuilding()` to fall within the range accepted by SonarQube
 - [Commit 7fdc854](https://github.com/C0dingViking/soen390-mini-capstone/commit/7fdc8544be8917c3adc4496b6fd701dfab6f4375#diff-f153045f65400fff2163396aea99b4c693824165ec539444573ae867ef256ed2R660) extracted duplicated code into a separate function
