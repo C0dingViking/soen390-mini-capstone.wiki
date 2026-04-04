@@ -25,13 +25,13 @@
 
 # Release 3
 
-1. []
-	- 
-2. [#136](https://github.com/C0dingViking/soen390-mini-capstone/pull/136)
+1. [#136](https://github.com/C0dingViking/soen390-mini-capstone/pull/136)
 	- Suggested general usability and UI upgrades
-3. []
-	- 
-4. []
-	- 
+2. [#144](https://github.com/C0dingViking/soen390-mini-capstone/pull/144)
+	- Ensured consistency with mockups and suggested improvements to functionality
+3. [#164](https://github.com/C0dingViking/soen390-mini-capstone/pull/164)
+	- Suggested further coverage of functionality based on requirements
+4. [#175](https://github.com/C0dingViking/soen390-mini-capstone/pull/175)
+	- Ensured proper message formatting and suggested additional usages of the new `dialog_helper`
 5.  [#134](https://github.com/C0dingViking/soen390-mini-capstone/pull/134)
 	- Ensured the workflow runs locally by requesting the necessary resources to test it locally on different machines
