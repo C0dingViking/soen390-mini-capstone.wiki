@@ -58,3 +58,7 @@
 - [Commit 422afe2](https://github.com/C0dingViking/soen390-mini-capstone/commit/422afe2f0545e91dfeecb6b55beb31a72fcfddc8) reduced the CC of the `build()` function for the `indoor_map` file
 - [Commit 6423f9c](https://github.com/C0dingViking/soen390-mini-capstone/commit/6423f9c329f06a3389580cf63018acde7812b450#diff-4d20f77186efd2d202f40e8fc745361b73f22546c0e2e7d52b1ad2ea1b5ab05bR5) extracted duplicated code into a new class 
 - [PR #178](https://github.com/C0dingViking/soen390-mini-capstone/pull/178) addressed maintainability issues detected by SonarQube
+- [Commit 376a2b8](https://github.com/C0dingViking/soen390-mini-capstone/commit/376a2b8c10277efe208e5e412705458a8daff9ca) addressed a maintainability issue detected by SonarQube.
+
+# Charts
+

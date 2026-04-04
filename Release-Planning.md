@@ -328,7 +328,10 @@ This Sprint focused on fixing usability issues detected during usability tests. 
 ## Lessons for Future Projects
 - **Requirement analysis and prioritization**
   Completing a proper requirement analysis at the beginning of the project and when new requirements are discovered would provide the team with a better understanding of the project's scope and help establish a clearer priority between user stories and epics.
-- 
+- **Importance of code reviews**
+  Maintaining a high level of attention to detail during code reviews, by carefully reviewing code and testing features on devices, helped the team identify issues early and provide meaningful feedback, resulting in higher quality deliverables.
+- **Task organization and estimation**
+  Organizing tasks by feature and assigning weights to user stories helped the team better understand the scope of work and coordinate responsibilities effectively. This approach provided clearer time estimates and enabled a more balanced distribution of work among team members.
 
 
 ## Burndown Chart
