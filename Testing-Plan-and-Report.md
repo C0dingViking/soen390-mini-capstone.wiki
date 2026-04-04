@@ -361,7 +361,7 @@ Updating the placeholder text:
 - Helps align the user’s mental model with the system
 
 #### Before
-<img src="./assets/Old_Search_bar.jpg" width="20%"/>
+<img src="./assets/Old_search_bar.jpg" width="20%"/>
 
 #### After
 <img src="./assets/new_search_bar.jpg" width="20%"/>
