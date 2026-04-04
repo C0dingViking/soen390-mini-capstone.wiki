@@ -299,9 +299,10 @@ The full report for the pilot session can be read on the [Full Scale Usability T
 	- It hides the waiting time for the Concordia shuttle and covers the current location and campus toggle buttons.  
 	- Although still usable, this reduces visibility and may lead to misinterpretation of information.  
 	- Layout adjustments or padding should be added to prevent overlap.
-3. Metro line colors cause confusion.  
-	- The green line is displayed as blue, which can be mistaken for the actual blue metro line.  
-	- Correct line colors should be used to improve clarity and reduce errors in navigation.
+3. The visibility of the route details is limited.
+	- The route details drawer would open partially and not show the route details.
+	- Users who were less familiar with navigation applications did not instinctually know that more details were available in the drawer.
+	- This could be remedied by increasing the default size of the drawer. 
 4. Campus toggle affordance is insufficient.  
 	- The toggle button is not clearly perceived as switchable.  
 	- Non-Concordia users struggled to distinguish SGW from LOY and relied on the bottom-left indicator.  
@@ -319,7 +320,182 @@ The full report for the pilot session can be read on the [Full Scale Usability T
 Made [EPIC-6](https://github.com/C0dingViking/soen390-mini-capstone/issues/125) to address the usability issues detected during the usability tests.
 The user stories of the EPIC were completed during Sprint 6.
 
-#### Decisions
-Some usability issues detected during the usability tests were not addressed since they would either provide a limited increase to usability or were detected by only a single user.  
-As an example, some users mentioned that having the route segments for buses and metros could use the same colors as the STM lines (e.g. green for the green line). 
-This would increase learnability since our application would be similar to current applications like Google Maps. However, more impactful usability issues were prioritized since other users also mentioned that they liked the current colors used for the route segments.
+### Pull Requests that Addressed Usability Issues
+- [US-6.1 (PR #163)](https://github.com/C0dingViking/soen390-mini-capstone/pull/163)
+- [US-6.2 (PR #167)](https://github.com/C0dingViking/soen390-mini-capstone/pull/167)
+- [US-6.3 (PR #171)](https://github.com/C0dingViking/soen390-mini-capstone/pull/171)
+- [US-6.4 (PR #175)](https://github.com/C0dingViking/soen390-mini-capstone/pull/175)
+- [US-6.5 (PR #168)](https://github.com/C0dingViking/soen390-mini-capstone/pull/168)
+- [US-6.6 (PR#170)](https://github.com/C0dingViking/soen390-mini-capstone/pull/170)
+- [US-6.7 (PR #164)](https://github.com/C0dingViking/soen390-mini-capstone/pull/164)
+- [US-6.8 (PR #174)](https://github.com/C0dingViking/soen390-mini-capstone/pull/174)
+- [US-6.9 (PR #165)](https://github.com/C0dingViking/soen390-mini-capstone/pull/165)
+
+###  Improvements Based on Usability Testing
+
+Based on both pilot and full-scale usability testing sessions, several key pain points were identified. 
+The following actions were prioritized and implemented to improve usability, clarity, and overall user confidence.
+
+#### Implemented Improvements
+
+**1. Removed clickable building markers**  
+Clickable markers were identified as a *major pain point*, often interfering with users trying to access building information.   
+By removing their interactivity:
+- We reduced accidental interactions and frustration  
+- Improved task flow when navigating to information pages  
+- Aligned with user expectations (markers created misleading affordance)
+
+#### Before
+<img src="./assets/clickable_markers.gif" width="20%"/>
+
+#### After
+<img src="./assets/no_clickable_markers.gif" width="20%"/>
+
+---
+
+**2. Improved search bar display text**  
+Users were confused about whether they were searching for a location or a destination.   
+Updating the placeholder text:
+- Clarifies system functionality and reduces ambiguity  
+- Improves learnability, especially for first-time users  
+- Helps align the user’s mental model with the system
+
+#### Before
+<img src="./assets/Old_Search_bar.jpg" width="20%"/>
+
+#### After
+<img src="./assets/new_search_bar.jpg" width="20%"/>
+
+---
+
+**3. Increased default size of the navigation drawer**  
+Route details were described as “hidden” or difficult to access.  
+Expanding the drawer:
+- Improves visibility of important information  
+- Reduces the need for extra interactions  
+- Ensures critical navigation details are immediately accessible
+
+#### Before
+<img src="./assets/small_nav_drawer.gif" width="20%"/>
+
+#### After
+<img src="./assets/big_nav_drawer.gif" width="20%"/>
+
+---
+
+**4. Added error pop-ups for unexpected behavior**  
+The app previously handled bugs silently, which confused users.   
+Introducing clear pop-ups:
+- Increases transparency and user trust  
+- Provides feedback when something goes wrong  
+- Helps users understand whether an issue is due to their actions or the system
+
+#### Before
+<img src="./assets/Snackbar_eg.jpg" width="20%"/>
+
+> [!NOTE]  
+> The before example is not an example of an error, but an example of the Snack Bar pop up that was used for errors.
+
+#### After
+<img src="./assets/new_error_popup.jpg" width="20%"/>
+
+---
+
+**5. Enabled selection of departure/arrival days and times**  
+Users reported confusion and limitations around time selection.  
+This update:
+- Provides greater flexibility and control  
+- Resolves ambiguity around scheduling 
+- Aligns the app with user expectations from similar tools
+
+#### Before
+<img src="./assets/time_only_selector.gif" width="20%"/>
+
+#### After
+<img src="./assets/date_time_selector.gif" width="20%"/>
+
+---
+
+**6. Highlighted indoor destinations and arrival rooms**  
+Users had difficulty identifying indoor destinations.  
+By visually highlighting them:
+- Improves spatial awareness and navigation clarity  
+- Reduces cognitive load when interpreting maps  
+- Makes indoor navigation more intuitive
+
+#### Before
+<img src="./assets/No_indoor_highlight.jpg" width="20%"/>
+
+#### After
+<img src="./assets/indoor_highlight.jpg" width="20%"/>
+
+---
+
+**7. Improved visibility of JMSB custom search card**  
+The custom building card for the John Molson School of Business was not consistently appearing.  
+Fixing this:
+- Ensures consistency in search results  
+- Reinforces user confidence in the search feature  
+- Improves efficiency when locating key buildings
+
+#### Before
+<img src="./assets/no_jmsb.gif" width="20%"/>
+
+#### After
+<img src="./assets/jmsb.gif" width="20%"/>
+
+---
+
+**8. Redesigned campus toggle as a pill switch**  
+Users struggled to understand the campus toggle.  
+Changing it to a pill-style switch:
+- Increases perceived affordance (it now clearly looks interactive)  
+- Makes the current state more visible  
+- Reduces confusion, especially for new users
+
+#### Before
+<img src="./assets/Old_campus_toggle.jpg" width="20%"/>
+
+#### After
+<img src="./assets/new_campus_toggle.jpg" width="20%" />
+
+---
+
+### Why Some Issues Were Not Addressed
+
+While many issues were identified, not all were prioritized for this iteration. Decisions were based on impact, frequency, and development constraints.
+
+**Previously addressed issues**
+- Example: unclear indoor map icon
+- This issue was addressed when making the apps UI match the one designed in the mockups
+
+**Bugs instead of usability issues**
+- Some detected issues were bugs that were not detected by the team, hence bug reports where opened and addressed for these issues.
+
+**Lower-impact or edge-case issues**
+- Examples: biking time showing “0 min”, minor UI clutter, or slight inconsistencies in wording  
+- These issues did not significantly block task completion or user success  
+- Addressing them would provide marginal gains compared to higher-priority fixes
+
+**Feature-level improvements (out of scope)**
+- Examples: full navigation (turn-by-turn), multiple route options, indoor-outdoor navigation integration  
+- These require substantial design and development effort  
+- They were identified as valuable but are better suited for future iterations rather than immediate fixes
+
+**Platform-specific or less frequent issues**
+- Examples: Android navigation bar overlap, rare navigation drawer bugs  
+- While important, these were not consistently experienced across users  
+- Prioritized behind issues affecting the majority of users
+
+**Subjective or preference-based feedback**
+- Examples: icon preferences, familiarity differences between users, expectations based on other apps  
+- These varied significantly between users  
+- Changes were only made when a clear usability issue (not preference) was identified
+
+### Summary
+The implemented changes focused on:
+- Reducing confusion and ambiguity  
+- Improving visibility and accessibility of key features  
+- Increasing user control and feedback  
+
+Lower-priority issues were deferred to ensure that the most impactful usability problems were addressed first, maximizing improvement within the given development scope.

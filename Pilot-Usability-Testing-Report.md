@@ -66,7 +66,7 @@
 - Information page is difficult to find, not clear that clicking on the building leads to it -> adding an extra btn in the hamburger menu to allow users to find the information page might be beneficial.
 - Giving route options to users might be useful since some users who are more familiar with a means of transportation might disagree with the suggested route
 - suggested using the colors of the metro lines to standardize w/ other apps like google maps
-- 
+
 ## Metrics
 
 > [!IMPORTANT]

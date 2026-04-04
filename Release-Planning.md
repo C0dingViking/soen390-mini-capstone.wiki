@@ -295,6 +295,42 @@ The entire team shares responsibility for implementing these improvements.
 
 ## Sprint Retrospective
 
+This Sprint focused on fixing usability issues detected during usability tests. This Sprint also focused on completing any missing requirements and fixing reported bugs.
+
+|User Story ID|Planned USP|Status|Notes|
+|:------|:----:|:------:|:--------------|
+|US-4.7|3|Completed||
+|US-6.1|2|Completed||
+|US-6.2|1|Completed||
+|US-6.3|2|Completed||
+|US-6.4|3|Completed||
+|US-6.5|5|Completed||
+|US-6.6|2|Completed||
+|US-6.7|2|Completed||
+|US-6.8|1|Completed||
+|US-6.9|2|Completed||
+|US-6.10|5|Completed||
+|Total|28|28||
+
+**Sprint 5 Velocity: 28** (28 of 28 story points were completed)
+
+> [!NOTE]
+> Due to this being the last Sprint, the retrospective will be focused on examining what was properly done during the Sprint and what lessons can be useful for future projects
+
+## What Was Properly Done
+- **Open communication**  
+  Having open channels of communication through discord helped keep the team on track. 
+- **Completing work on time**
+  Completing work as early as possible reduced stress and allowed better work to be completed.
+- **Removed This Sprint’s Team Meeting**
+  Removing the unnecessary team meeting decreased the team's fatigue and provided team members with more time to work.
+
+## Lessons for Future Projects
+- **Requirement analysis and prioritization**
+  Completing a proper requirement analysis at the beginning of the project and when new requirements are discovered would provide the team with a better understanding of the project's scope and help establish a clearer priority between user stories and epics.
+- 
+
+
 ## Burndown Chart
 
 <p align="center">
