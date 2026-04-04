@@ -104,10 +104,13 @@ This strategy ensures that the core logic and data handling in the project are t
 |Sprint 3| [Sprint 3 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%203%22%20sort%3Acreated-asc)|
 |Sprint 4|[Sprint 4 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%204%22%20sort%3Acreated-asc)|
 |Sprint 5| [Sprint 5 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%205%22%20sort%3Acreated-asc)|
+|Sprint 6| [Sprint 6 ATs](https://github.com/C0dingViking/soen390-mini-capstone/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22acceptance%20test%22%20milestone%3A%22Sprint%206%22%20sort%3Acreated-asc)|
 
 # System/E2E Tests
 
 The project uses the Patrol framework for end‑to‑end testing. It was chosen because Patrol can interact with both Flutter widgets and native UI elements, such as permission dialogs, system pop‑ups, and platform‑specific screens. It lets us test the app the same way a real user interacts with it. All Patrol tests are stored in the folder concordia_campus_guide/patrol_test. A single Patrol e2e test typically takes around four minutes to run, and executing the full suite would significantly slow down CI feedback cycles. Instead, e2e tests are run manually or in dedicated workflows where their longer execution time is acceptable. GIFs for the corresponding user stories are presented below:
+
+All the GIFs of the E2E tests can be found in the [`concordia_campus_guide/patrol_test/GIFs`](https://github.com/C0dingViking/soen390-mini-capstone/tree/main/concordia_campus_guide/patrol_test/GIFs) folder.
 
 ## [US 1.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/8) [US 1.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/9) [US 1.3](https://github.com/C0dingViking/soen390-mini-capstone/issues/10)
 
@@ -165,10 +168,10 @@ No E2E test can be created for this user story due to limitations with Patrol. T
 ## [US 4.7](https://github.com/C0dingViking/soen390-mini-capstone/issues/42)
 
 ## [US 5.1](https://github.com/C0dingViking/soen390-mini-capstone/issues/39)
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-6/concordia_campus_guide/patrol_test/GIFs/E2E_51.gif)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_51.gif)
 
 ## [US 5.2](https://github.com/C0dingViking/soen390-mini-capstone/issues/40)
-[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/Sprint-6/concordia_campus_guide/patrol_test/GIFs/E2E_52.gif)
+[[gif]](https://github.com/C0dingViking/soen390-mini-capstone/blob/main/concordia_campus_guide/patrol_test/GIFs/E2E_52.gif)
 
 # Usability Testing
 
