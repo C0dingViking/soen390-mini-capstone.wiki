@@ -108,3 +108,11 @@ No refactoring completed during Sprint 1.
 |Extract Class|https://github.com/C0dingViking/soen390-mini-capstone/commit/2e51b24b0e0533fc0ec3bd963dc054fcd162f809#diff-048368185118a180aa11b291bcf5fd35e0540ccdf16740530313c49097f0945eR7 |
 |Extract Class|https://github.com/C0dingViking/soen390-mini-capstone/commit/6423f9c329f06a3389580cf63018acde7812b450#diff-4d20f77186efd2d202f40e8fc745361b73f22546c0e2e7d52b1ad2ea1b5ab05bR5 |
 |Extract Variable|https://github.com/C0dingViking/soen390-mini-capstone/commit/8725fbb36cac7a4ac2f46dfdf9e5a1ec2603ccaa#diff-048368185118a180aa11b291bcf5fd35e0540ccdf16740530313c49097f0945eR8-L16 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/715d9a5420b5b9ec30362ff65c1a1f46c3e38a61#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR680-R724 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/7b96b819e9ef8a2ffa92f33b6decf91efca9840f#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR719-R765 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/b966588c65358b992a3cb58362a7ed976ebaecba#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR651-R757 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/2bfd2fd74f4d204d30be933af6204201cbcc9b62#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR743-R764 |
+|Change Function Declaration|https://github.com/C0dingViking/soen390-mini-capstone/commit/67fc2db0115da67dc100eff0aa44050b8d46221f#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eL594-R591 |
+|Introduce Parameter Object|https://github.com/C0dingViking/soen390-mini-capstone/commit/67fc2db0115da67dc100eff0aa44050b8d46221f#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR631-R636 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/dfa266c1546cbd2c5d5d5aed3bbe1fe09a156525#diff-d470e79dd9a6f07730206385019c4f5c284a714dacb19eb5e14a354d3f26c01eR724-R786 |
+|Extract Function|https://github.com/C0dingViking/soen390-mini-capstone/commit/d1d2c5b3708985690a8c7d8fb57da1dcb1fc6b72#diff-a4c283085c4f80d78adc903fc46676ae9dc26cf6f442caf25c4a2b9e4190dd5dR691-R696 |

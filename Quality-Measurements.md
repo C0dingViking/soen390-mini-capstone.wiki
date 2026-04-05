@@ -51,6 +51,10 @@
 
 # Sprint 6
 
+<p align="center">
+  <img width="85%" height="auto" alt="Sprint 6 Overall Sonar Summary" src="./assets/sprint6_sonar_summary.png" />
+</p>
+
 ## PRs/Commits Addressing SonarQube Issues
 - [Commit d1d8896](https://github.com/C0dingViking/soen390-mini-capstone/commit/d1d8896204124997546929613ee45985c2fa650b) reduced the CC of `_buildingSuggestions()` to fall within the range accepted by SonarQube
 - [Commit ff2d78f](https://github.com/C0dingViking/soen390-mini-capstone/commit/ff2d78f6dca3f39529829ad9c3354edf3ddbaf99) reduced the CC of `_queryableLocationsForBuilding()` to fall within the range accepted by SonarQube
@@ -59,6 +63,21 @@
 - [Commit 6423f9c](https://github.com/C0dingViking/soen390-mini-capstone/commit/6423f9c329f06a3389580cf63018acde7812b450#diff-4d20f77186efd2d202f40e8fc745361b73f22546c0e2e7d52b1ad2ea1b5ab05bR5) extracted duplicated code into a new class 
 - [PR #178](https://github.com/C0dingViking/soen390-mini-capstone/pull/178) addressed maintainability issues detected by SonarQube
 - [Commit 376a2b8](https://github.com/C0dingViking/soen390-mini-capstone/commit/376a2b8c10277efe208e5e412705458a8daff9ca) addressed a maintainability issue detected by SonarQube.
+- [Commit 715d9a5](https://github.com/C0dingViking/soen390-mini-capstone/commit/715d9a5420b5b9ec30362ff65c1a1f46c3e38a61) extracted `buildWalkable` and `_buildClearance` into methods to reduce CC to fall within the range accepted by SonarQube
+- [Commit 7b96b81](https://github.com/C0dingViking/soen390-mini-capstone/commit/7b96b819e9ef8a2ffa92f33b6decf91efca9840f) extracted `nearestWalkableCell` logic into private method to reduce CC to fall within the range accepted by SonarQube
+- [Commit b966588](https://github.com/C0dingViking/soen390-mini-capstone/commit/b966588c65358b992a3cb58362a7ed976ebaecba) extracted A* logic into a method to reduce CC to fall within the range accepted by SonarQube
+- [Commit 2bfd2fd](https://github.com/C0dingViking/soen390-mini-capstone/commit/2bfd2fd74f4d204d30be933af6204201cbcc9b62) extracted path reconstruction logic into method to reduce CC to fall within the range accepted by SonarQube
+- [Commit 67fc2db](https://github.com/C0dingViking/soen390-mini-capstone/commit/67fc2db0115da67dc100eff0aa44050b8d46221f) reduced the number of params for `_nearestWalkableCell` and `_runAStar` to fall within the range accepted by SonarQube
+- [Commit dfa266c](https://github.com/C0dingViking/soen390-mini-capstone/commit/dfa266c1546cbd2c5d5d5aed3bbe1fe09a156525) extracted neighbor processing logic to reduce CC to fall within the range accepted by SonarQube
+- [Commit d1d2c5b](https://github.com/C0dingViking/soen390-mini-capstone/commit/d1d2c5b3708985690a8c7d8fb57da1dcb1fc6b72) extracted path computation and setting logic into method to reduce CC to fall within the range accepted by SonarQube
+- [PR #187](https://github.com/C0dingViking/soen390-mini-capstone/pull/187) fixed a maintainability issue
 
 # Charts
 
+<p align="center">
+  <img width= 60% src="./assets/issues.png"/>
+</p>
+
+<p align="center">
+  <img width= 60% src="./assets/quality.png"/>
+</p>

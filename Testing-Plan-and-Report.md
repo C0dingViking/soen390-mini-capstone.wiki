@@ -34,6 +34,15 @@ A snippet can be found below.
   <img width="85%" height="auto" alt="Sprint 5 test report" src="https://github.com/user-attachments/assets/d910758d-3412-4bc1-87e8-617ad131ece8" />
 </p>
 
+### Sprint 6
+
+The report for Sprint 6 can currently be found as an artifact at this [link](https://github.com/C0dingViking/soen390-mini-capstone/runs/70017463938#r0).  
+A snippet can be found below.
+
+<p align="center">
+  <img width="85%" height="auto" alt="Sprint 6 test report" src="./assets/sprint6_test_report.png" />
+</p>
+
 ## Tools
 
 We are using the following tools for unit testing in our Flutter project:
@@ -94,6 +103,12 @@ This strategy ensures that the core logic and data handling in the project are t
 
 <p align="center">
   <img width="85%" height="auto" alt="Sprint 5 Code Coverage" src="https://github.com/user-attachments/assets/8587f642-6e9d-4eae-9676-778fb13a322b" />
+</p>
+
+## Sprint 6 Code Coverage
+
+<p align="center">
+  <img width="85%" height="auto" alt="Sprint 6 Code Coverage" src="./assets/sprint6_code_coverage.png" />
 </p>
 
 # Acceptance Testing
